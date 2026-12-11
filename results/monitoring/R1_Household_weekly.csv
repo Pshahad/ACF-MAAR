@@ -1,0 +1,194 @@
+dataset,week,start,end,D2,L_eff,skipped,event,alert@0.01,alert@0.05,CUSUM-mean signal,EWMA-var signal,EWMA-ac1 signal
+Household,1,2007-03-12,2007-03-18 23:45:00,114.91886078010045,96,False,,True,True,False,False,False
+Household,2,2007-03-19,2007-03-25 23:45:00,15.066977606988253,96,False,,False,False,False,False,False
+Household,3,2007-03-26,2007-04-01 23:45:00,8.506547148280811,96,False,,False,False,False,False,False
+Household,4,2007-04-02,2007-04-08 23:45:00,123.87276377370375,96,False,,True,True,False,False,False
+Household,5,2007-04-09,2007-04-15 23:45:00,56.565863105790584,96,False,,False,False,False,False,False
+Household,6,2007-04-16,2007-04-22 23:45:00,32.71462462818721,96,False,,False,False,False,False,False
+Household,7,2007-04-23,2007-04-29 23:45:00,,96,True,,False,False,False,False,False
+Household,8,2007-04-30,2007-05-06 23:45:00,,96,True,,False,False,False,False,False
+Household,9,2007-05-07,2007-05-13 23:45:00,64.28706772742203,96,False,,False,False,False,False,False
+Household,10,2007-05-14,2007-05-20 23:45:00,59.1520910601361,96,False,,False,False,False,False,False
+Household,11,2007-05-21,2007-05-27 23:45:00,51.51967871412974,96,False,,False,False,False,False,False
+Household,12,2007-05-28,2007-06-03 23:45:00,50.48331258465558,96,False,,False,False,False,False,False
+Household,13,2007-06-04,2007-06-10 23:45:00,55.76383083222247,96,False,,False,False,False,False,False
+Household,14,2007-06-11,2007-06-17 23:45:00,24.268848233002757,96,False,,False,False,False,False,False
+Household,15,2007-06-18,2007-06-24 23:45:00,113.6679165837951,96,False,,True,True,False,False,False
+Household,16,2007-06-25,2007-07-01 23:45:00,117.65332439353878,96,False,,True,True,False,False,False
+Household,17,2007-07-02,2007-07-08 23:45:00,102.89389480157143,96,False,,False,True,False,False,False
+Household,18,2007-07-09,2007-07-15 23:45:00,102.0641746313058,96,False,,False,True,False,False,False
+Household,19,2007-07-16,2007-07-22 23:45:00,85.77794992692097,96,False,,False,True,False,False,False
+Household,20,2007-07-23,2007-07-29 23:45:00,47.91520137592716,96,False,,False,False,False,False,False
+Household,21,2007-07-30,2007-08-05 23:45:00,75.57313873584934,96,False,August holidays,False,False,False,False,False
+Household,22,2007-08-06,2007-08-12 23:45:00,101.65065322963949,96,False,August holidays,False,True,False,False,False
+Household,23,2007-08-13,2007-08-19 23:45:00,39.520169289938195,96,False,August holidays,False,False,False,False,True
+Household,24,2007-08-20,2007-08-26 23:45:00,90.00325911603375,96,False,August holidays,False,True,False,True,True
+Household,25,2007-08-27,2007-09-02 23:45:00,42.78872255440515,96,False,August holidays,False,False,False,False,False
+Household,26,2007-09-03,2007-09-09 23:45:00,76.56343307842135,96,False,,False,False,False,False,False
+Household,27,2007-09-10,2007-09-16 23:45:00,96.26899261531912,96,False,,False,True,False,False,False
+Household,28,2007-09-17,2007-09-23 23:45:00,132.48889819483148,96,False,,True,True,False,False,False
+Household,29,2007-09-24,2007-09-30 23:45:00,121.06133523023783,96,False,,True,True,False,False,False
+Household,30,2007-10-01,2007-10-07 23:45:00,59.877410730682236,96,False,,False,False,False,False,False
+Household,31,2007-10-08,2007-10-14 23:45:00,68.69219533451935,96,False,,False,False,False,False,False
+Household,32,2007-10-15,2007-10-21 23:45:00,76.9013144686557,96,False,,False,False,False,False,False
+Household,33,2007-10-22,2007-10-28 23:45:00,69.04023205374801,96,False,,False,False,False,True,False
+Household,34,2007-10-29,2007-11-04 23:45:00,59.90595524271683,96,False,,False,False,False,False,False
+Household,35,2007-11-05,2007-11-11 23:45:00,63.38864037894546,96,False,,False,False,False,False,False
+Household,36,2007-11-12,2007-11-18 23:45:00,123.35658432198325,96,False,,True,True,False,False,False
+Household,37,2007-11-19,2007-11-25 23:45:00,83.39704960095892,96,False,,False,True,False,False,False
+Household,38,2007-11-26,2007-12-02 23:45:00,27.813447572560754,96,False,,False,False,False,True,True
+Household,39,2007-12-03,2007-12-09 23:45:00,87.45000285589168,96,False,,False,True,False,False,False
+Household,40,2007-12-10,2007-12-16 23:45:00,60.482123802877936,96,False,,False,False,False,False,False
+Household,41,2007-12-17,2007-12-23 23:45:00,100.3516173689662,96,False,,False,True,False,False,False
+Household,42,2007-12-24,2007-12-30 23:45:00,167.97283671608477,96,False,Christmas-New Year,True,True,True,False,False
+Household,43,2007-12-31,2008-01-06 23:45:00,69.41795456080624,96,False,Christmas-New Year,False,False,False,False,False
+Household,44,2008-01-07,2008-01-13 23:45:00,19.49339845193518,96,False,,False,False,False,False,False
+Household,45,2008-01-14,2008-01-20 23:45:00,83.96091892373865,96,False,,False,True,False,False,False
+Household,46,2008-01-21,2008-01-27 23:45:00,81.38345760363976,96,False,,False,True,False,True,True
+Household,47,2008-01-28,2008-02-03 23:45:00,38.81876362147381,96,False,,False,False,False,False,False
+Household,48,2008-02-04,2008-02-10 23:45:00,92.09864557471839,96,False,,False,True,False,False,False
+Household,49,2008-02-11,2008-02-17 23:45:00,89.42302878591633,96,False,,False,True,False,False,False
+Household,50,2008-02-18,2008-02-24 23:45:00,96.56746069812704,96,False,,False,True,False,False,False
+Household,51,2008-02-25,2008-03-02 23:45:00,51.1039736407416,96,False,,False,False,False,False,False
+Household,52,2008-03-03,2008-03-09 23:45:00,53.10974437697103,96,False,,False,False,False,False,False
+Household,53,2008-03-10,2008-03-16 23:45:00,80.77870648758213,96,False,,False,False,False,False,False
+Household,54,2008-03-17,2008-03-23 23:45:00,65.63381430300078,96,False,,False,False,False,False,False
+Household,55,2008-03-24,2008-03-30 23:45:00,72.1027148926162,96,False,,False,False,False,False,False
+Household,56,2008-03-31,2008-04-06 23:45:00,74.99249249112583,96,False,,False,False,False,False,False
+Household,57,2008-04-07,2008-04-13 23:45:00,33.40633626627239,96,False,,False,False,False,False,False
+Household,58,2008-04-14,2008-04-20 23:45:00,91.84037723772607,96,False,,False,True,False,False,False
+Household,59,2008-04-21,2008-04-27 23:45:00,89.13532628666754,96,False,,False,True,False,False,False
+Household,60,2008-04-28,2008-05-04 23:45:00,29.05993710943863,96,False,,False,False,False,False,False
+Household,61,2008-05-05,2008-05-11 23:45:00,82.22791975691308,96,False,,False,True,False,False,False
+Household,62,2008-05-12,2008-05-18 23:45:00,99.05097190072013,96,False,,False,True,False,False,False
+Household,63,2008-05-19,2008-05-25 23:45:00,53.0355266822321,96,False,,False,False,False,False,False
+Household,64,2008-05-26,2008-06-01 23:45:00,66.04640747150447,96,False,,False,False,False,False,True
+Household,65,2008-06-02,2008-06-08 23:45:00,70.08687560489679,96,False,,False,False,False,False,False
+Household,66,2008-06-09,2008-06-15 23:45:00,46.43357362050993,96,False,,False,False,False,False,False
+Household,67,2008-06-16,2008-06-22 23:45:00,103.114922042713,96,False,,False,True,False,False,False
+Household,68,2008-06-23,2008-06-29 23:45:00,61.76087532741043,96,False,,False,False,False,False,False
+Household,69,2008-06-30,2008-07-06 23:45:00,66.30249633278981,96,False,,False,False,False,False,True
+Household,70,2008-07-07,2008-07-13 23:45:00,137.8139221579143,96,False,,True,True,False,False,False
+Household,71,2008-07-14,2008-07-20 23:45:00,126.79656308984582,96,False,,True,True,False,False,False
+Household,72,2008-07-21,2008-07-27 23:45:00,126.34268308941232,96,False,,True,True,False,False,False
+Household,73,2008-07-28,2008-08-03 23:45:00,60.45019494186761,96,False,August holidays,False,False,False,False,False
+Household,74,2008-08-04,2008-08-10 23:45:00,41.2912585049368,96,False,August holidays,False,False,False,False,False
+Household,75,2008-08-11,2008-08-17 23:45:00,528.9767164842178,96,False,August holidays,True,True,False,False,False
+Household,76,2008-08-18,2008-08-24 23:45:00,795.3134250037556,96,False,August holidays,True,True,False,False,False
+Household,77,2008-08-25,2008-08-31 23:45:00,102.6817396264207,96,False,August holidays,False,True,False,False,False
+Household,78,2008-09-01,2008-09-07 23:45:00,93.45797245601818,96,False,,False,True,False,False,False
+Household,79,2008-09-08,2008-09-14 23:45:00,104.98110600252687,96,False,,False,True,False,False,False
+Household,80,2008-09-15,2008-09-21 23:45:00,128.30684874406535,96,False,,True,True,False,False,False
+Household,81,2008-09-22,2008-09-28 23:45:00,84.58347688526013,96,False,,False,True,False,False,False
+Household,82,2008-09-29,2008-10-05 23:45:00,98.05763773592415,96,False,,False,True,False,False,False
+Household,83,2008-10-06,2008-10-12 23:45:00,91.77302405532711,96,False,,False,True,False,True,True
+Household,84,2008-10-13,2008-10-19 23:45:00,93.54497248360163,96,False,,False,True,True,False,False
+Household,85,2008-10-20,2008-10-26 23:45:00,81.96304165306685,96,False,,False,True,False,False,False
+Household,86,2008-10-27,2008-11-02 23:45:00,57.55022759260983,96,False,,False,False,False,False,False
+Household,87,2008-11-03,2008-11-09 23:45:00,5.879013546627498,96,False,,False,False,False,True,True
+Household,88,2008-11-10,2008-11-16 23:45:00,48.312507210015056,96,False,,False,False,False,False,False
+Household,89,2008-11-17,2008-11-23 23:45:00,19.56890080032909,96,False,,False,False,True,False,False
+Household,90,2008-11-24,2008-11-30 23:45:00,76.64407091018128,96,False,,False,False,False,False,False
+Household,91,2008-12-01,2008-12-07 23:45:00,58.04107878710169,96,False,,False,False,False,False,False
+Household,92,2008-12-08,2008-12-14 23:45:00,102.84212696076,96,False,,False,True,False,False,False
+Household,93,2008-12-15,2008-12-21 23:45:00,80.86428834394886,96,False,,False,False,False,True,False
+Household,94,2008-12-22,2008-12-28 23:45:00,41.393666739870994,96,False,Christmas-New Year,False,False,False,False,False
+Household,95,2008-12-29,2009-01-04 23:45:00,45.54747558652197,96,False,Christmas-New Year,False,False,False,False,False
+Household,96,2009-01-05,2009-01-11 23:45:00,109.42817166720522,96,False,,True,True,False,False,False
+Household,97,2009-01-12,2009-01-18 23:45:00,26.430382820822576,96,False,,False,False,False,False,False
+Household,98,2009-01-19,2009-01-25 23:45:00,39.156104315794764,96,False,,False,False,False,False,False
+Household,99,2009-01-26,2009-02-01 23:45:00,73.25798501017573,96,False,,False,False,False,False,False
+Household,100,2009-02-02,2009-02-08 23:45:00,38.5485153508813,96,False,,False,False,False,False,False
+Household,101,2009-02-09,2009-02-15 23:45:00,83.53279123142886,96,False,,False,True,False,False,False
+Household,102,2009-02-16,2009-02-22 23:45:00,54.43570598715377,96,False,,False,False,True,True,False
+Household,103,2009-02-23,2009-03-01 23:45:00,39.43349055649532,96,False,,False,False,False,False,False
+Household,104,2009-03-02,2009-03-08 23:45:00,78.66888051283237,96,False,,False,False,False,False,False
+Household,105,2009-03-09,2009-03-15 23:45:00,71.63661144553893,96,False,,False,False,False,False,False
+Household,106,2009-03-16,2009-03-22 23:45:00,85.99027524561039,96,False,,False,True,False,False,False
+Household,107,2009-03-23,2009-03-29 23:45:00,86.68857397584432,96,False,,False,True,False,False,False
+Household,108,2009-03-30,2009-04-05 23:45:00,88.96309837952036,96,False,,False,True,False,False,True
+Household,109,2009-04-06,2009-04-12 23:45:00,91.1048102205296,96,False,,False,True,False,False,False
+Household,110,2009-04-13,2009-04-19 23:45:00,97.15425462324228,96,False,,False,True,False,False,False
+Household,111,2009-04-20,2009-04-26 23:45:00,65.32727104773531,96,False,,False,False,False,False,False
+Household,112,2009-04-27,2009-05-03 23:45:00,109.45901755427764,96,False,,True,True,False,False,False
+Household,113,2009-05-04,2009-05-10 23:45:00,50.001942794964265,96,False,,False,False,False,False,False
+Household,114,2009-05-11,2009-05-17 23:45:00,158.5280798490686,96,False,,True,True,False,False,False
+Household,115,2009-05-18,2009-05-24 23:45:00,93.66500956466348,96,False,,False,True,False,False,False
+Household,116,2009-05-25,2009-05-31 23:45:00,129.08341713377115,96,False,,True,True,False,False,False
+Household,117,2009-06-01,2009-06-07 23:45:00,94.0236532895816,96,False,,False,True,False,False,False
+Household,118,2009-06-08,2009-06-14 23:45:00,,96,True,,False,False,False,False,False
+Household,119,2009-06-15,2009-06-21 23:45:00,,96,True,,False,False,False,False,False
+Household,120,2009-06-22,2009-06-28 23:45:00,85.71832886579676,96,False,,False,True,False,False,False
+Household,121,2009-06-29,2009-07-05 23:45:00,134.8896626896217,96,False,,True,True,False,False,False
+Household,122,2009-07-06,2009-07-12 23:45:00,102.12244816453725,96,False,,False,True,False,False,False
+Household,123,2009-07-13,2009-07-19 23:45:00,45.09649271933107,96,False,,False,False,False,False,False
+Household,124,2009-07-20,2009-07-26 23:45:00,98.77257695304918,96,False,,False,True,False,False,False
+Household,125,2009-07-27,2009-08-02 23:45:00,125.12131572614024,96,False,August holidays,True,True,False,False,False
+Household,126,2009-08-03,2009-08-09 23:45:00,81.21787708013301,96,False,August holidays,False,True,False,False,False
+Household,127,2009-08-10,2009-08-16 23:45:00,,96,True,August holidays,False,False,False,False,False
+Household,128,2009-08-17,2009-08-23 23:45:00,93.9663102448811,96,False,August holidays,False,True,False,False,False
+Household,129,2009-08-24,2009-08-30 23:45:00,64.14885860508576,96,False,August holidays,False,False,False,False,False
+Household,130,2009-08-31,2009-09-06 23:45:00,110.06939509317388,96,False,August holidays,True,True,False,False,False
+Household,131,2009-09-07,2009-09-13 23:45:00,101.89476950413821,96,False,,False,True,False,False,False
+Household,132,2009-09-14,2009-09-20 23:45:00,83.38726641884566,96,False,,False,True,False,False,False
+Household,133,2009-09-21,2009-09-27 23:45:00,130.9091251363987,96,False,,True,True,False,False,False
+Household,134,2009-09-28,2009-10-04 23:45:00,102.8836302620943,96,False,,False,True,False,False,False
+Household,135,2009-10-05,2009-10-11 23:45:00,82.45954382529644,96,False,,False,True,False,False,False
+Household,136,2009-10-12,2009-10-18 23:45:00,62.173328693849996,96,False,,False,False,False,False,False
+Household,137,2009-10-19,2009-10-25 23:45:00,39.078830730396305,96,False,,False,False,False,False,False
+Household,138,2009-10-26,2009-11-01 23:45:00,92.19948064512258,96,False,,False,True,False,False,False
+Household,139,2009-11-02,2009-11-08 23:45:00,65.7744855423893,96,False,,False,False,False,False,False
+Household,140,2009-11-09,2009-11-15 23:45:00,61.60979959459616,96,False,,False,False,False,False,False
+Household,141,2009-11-16,2009-11-22 23:45:00,69.45456342758865,96,False,,False,False,False,False,True
+Household,142,2009-11-23,2009-11-29 23:45:00,101.5528353858197,96,False,,False,True,False,True,True
+Household,143,2009-11-30,2009-12-06 23:45:00,62.868105633858995,96,False,,False,False,False,False,False
+Household,144,2009-12-07,2009-12-13 23:45:00,127.11235570526406,96,False,,True,True,False,False,False
+Household,145,2009-12-14,2009-12-20 23:45:00,53.47803636306895,96,False,,False,False,False,False,False
+Household,146,2009-12-21,2009-12-27 23:45:00,119.062018840761,96,False,Christmas-New Year,True,True,False,False,False
+Household,147,2009-12-28,2010-01-03 23:45:00,114.50616813897597,96,False,Christmas-New Year,True,True,False,True,False
+Household,148,2010-01-04,2010-01-10 23:45:00,76.13825959247416,96,False,,False,False,False,True,False
+Household,149,2010-01-11,2010-01-17 23:45:00,,96,True,,False,False,False,False,False
+Household,150,2010-01-18,2010-01-24 23:45:00,101.68455092044789,96,False,,False,True,False,False,False
+Household,151,2010-01-25,2010-01-31 23:45:00,100.31744076361764,96,False,,False,True,False,False,False
+Household,152,2010-02-01,2010-02-07 23:45:00,64.96826847903412,96,False,,False,False,False,False,False
+Household,153,2010-02-08,2010-02-14 23:45:00,53.16423960687211,96,False,,False,False,False,False,False
+Household,154,2010-02-15,2010-02-21 23:45:00,64.91813481278287,96,False,,False,False,False,False,False
+Household,155,2010-02-22,2010-02-28 23:45:00,46.59641924330937,96,False,,False,False,False,False,False
+Household,156,2010-03-01,2010-03-07 23:45:00,84.93297956802542,96,False,,False,True,False,False,False
+Household,157,2010-03-08,2010-03-14 23:45:00,92.77419821414513,96,False,,False,True,False,False,False
+Household,158,2010-03-15,2010-03-21 23:45:00,,96,True,,False,False,False,False,False
+Household,159,2010-03-22,2010-03-28 23:45:00,105.3723887485881,96,False,,False,True,False,False,False
+Household,160,2010-03-29,2010-04-04 23:45:00,125.90877337157892,96,False,,True,True,False,False,False
+Household,161,2010-04-05,2010-04-11 23:45:00,88.84520038411205,96,False,,False,True,False,False,True
+Household,162,2010-04-12,2010-04-18 23:45:00,116.11971836321828,96,False,,True,True,False,False,False
+Household,163,2010-04-19,2010-04-25 23:45:00,89.45686230892093,96,False,,False,True,False,False,False
+Household,164,2010-04-26,2010-05-02 23:45:00,40.841354732240575,96,False,,False,False,False,False,False
+Household,165,2010-05-03,2010-05-09 23:45:00,116.39067499854087,96,False,,True,True,False,False,False
+Household,166,2010-05-10,2010-05-16 23:45:00,74.2225167500424,96,False,,False,False,False,False,False
+Household,167,2010-05-17,2010-05-23 23:45:00,76.39707580080588,96,False,,False,False,False,False,False
+Household,168,2010-05-24,2010-05-30 23:45:00,79.0874235394742,96,False,,False,False,False,False,False
+Household,169,2010-05-31,2010-06-06 23:45:00,72.94653107641224,96,False,,False,False,False,False,False
+Household,170,2010-06-07,2010-06-13 23:45:00,73.0043778668531,96,False,,False,False,False,False,False
+Household,171,2010-06-14,2010-06-20 23:45:00,81.00223238540602,96,False,,False,False,False,False,False
+Household,172,2010-06-21,2010-06-27 23:45:00,107.23543624653257,96,False,,False,True,False,False,False
+Household,173,2010-06-28,2010-07-04 23:45:00,91.51622015657729,96,False,,False,True,False,False,False
+Household,174,2010-07-05,2010-07-11 23:45:00,139.79945202079733,96,False,,True,True,False,False,False
+Household,175,2010-07-12,2010-07-18 23:45:00,36.939665169370315,96,False,,False,False,False,False,False
+Household,176,2010-07-19,2010-07-25 23:45:00,75.39851939041908,96,False,,False,False,False,False,False
+Household,177,2010-07-26,2010-08-01 23:45:00,58.952766469585484,96,False,August holidays,False,False,False,False,False
+Household,178,2010-08-02,2010-08-08 23:45:00,305.12425891363756,96,False,August holidays,True,True,False,False,False
+Household,179,2010-08-09,2010-08-15 23:45:00,88.20750499683015,96,False,August holidays,False,True,False,False,False
+Household,180,2010-08-16,2010-08-22 23:45:00,,96,True,August holidays,False,False,False,False,False
+Household,181,2010-08-23,2010-08-29 23:45:00,52.3319582466319,96,False,August holidays,False,False,False,False,True
+Household,182,2010-08-30,2010-09-05 23:45:00,121.52580661033524,96,False,August holidays,True,True,False,False,False
+Household,183,2010-09-06,2010-09-12 23:45:00,115.3210818009375,96,False,,True,True,False,False,False
+Household,184,2010-09-13,2010-09-19 23:45:00,116.41575429551858,96,False,,True,True,False,False,False
+Household,185,2010-09-20,2010-09-26 23:45:00,,96,True,,False,False,False,False,False
+Household,186,2010-09-27,2010-10-03 23:45:00,,96,True,,False,False,False,False,False
+Household,187,2010-10-04,2010-10-10 23:45:00,83.57016551146808,96,False,,False,True,False,False,False
+Household,188,2010-10-11,2010-10-17 23:45:00,71.5502959961438,96,False,,False,False,False,False,False
+Household,189,2010-10-18,2010-10-24 23:45:00,61.4186718274107,96,False,,False,False,False,False,False
+Household,190,2010-10-25,2010-10-31 23:45:00,47.82863502242749,96,False,,False,False,False,False,False
+Household,191,2010-11-01,2010-11-07 23:45:00,63.19776212581249,96,False,,False,False,False,True,False
+Household,192,2010-11-08,2010-11-14 23:45:00,128.19143495720795,96,False,,True,True,False,False,False
+Household,193,2010-11-15,2010-11-21 23:45:00,101.21920103248824,96,False,,False,True,False,False,False

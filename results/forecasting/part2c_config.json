@@ -1,0 +1,170 @@
+{
+  "ADWIN_DELTA": 0.002,
+  "LEVEL_NORM": true,
+  "DATASETS": {
+    "AEMO_NSW": 48,
+    "Household": 96,
+    "ETTm1": 96
+  },
+  "PH1_WEEKS": 12,
+  "T1_WEEKS": 2,
+  "GATE": 12,
+  "K_LAGS": 8,
+  "N_RANDOM": 5,
+  "SEED": 2026,
+  "horizons": [
+    "1 step",
+    "1 day"
+  ],
+  "automl": {
+    "tier2a": [
+      "ridge",
+      "lasso",
+      "enet",
+      "bayes",
+      "omp",
+      "huber",
+      "ols",
+      "pa"
+    ],
+    "tier2b": [
+      "extratrees",
+      "forest",
+      "tree",
+      "knn"
+    ],
+    "R_EXIT": 0.9,
+    "cv": "3-fold rolling origin, MAE"
+  },
+  "dlinear": {
+    "lookback": "one week",
+    "kernel": 25,
+    "phase1_fit": "ridge least squares (lambda 1)",
+    "online": "SGD, lr chosen on Phase I from LR_GRID",
+    "lr_grid": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001
+    ]
+  },
+  "triggers": {
+    "AEMO_NSW|ACF": [
+      20,
+      37,
+      61,
+      101,
+      129,
+      156
+    ],
+    "AEMO_NSW|CUSUM": [
+      57,
+      59,
+      61,
+      102,
+      103,
+      104,
+      107,
+      116,
+      146,
+      149,
+      152,
+      155
+    ],
+    "AEMO_NSW|EWMA-ac1": [
+      13,
+      19,
+      21,
+      22,
+      25,
+      32,
+      45,
+      52,
+      56,
+      59,
+      60,
+      75,
+      77,
+      78,
+      79,
+      81,
+      83,
+      84,
+      87,
+      89,
+      91,
+      92,
+      100,
+      101,
+      102,
+      103,
+      104,
+      107,
+      110,
+      111,
+      112,
+      114,
+      116,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      141,
+      144,
+      145,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      155,
+      156
+    ],
+    "Household|ACF": [
+      28,
+      64,
+      86
+    ],
+    "Household|CUSUM": [
+      54,
+      96,
+      101,
+      114
+    ],
+    "Household|EWMA-ac1": [
+      35,
+      36,
+      50,
+      58,
+      76,
+      81,
+      95,
+      99,
+      120,
+      153,
+      154,
+      173,
+      193
+    ],
+    "ETTm1|ACF": [
+      93
+    ],
+    "ETTm1|CUSUM": [
+      23
+    ],
+    "ETTm1|EWMA-ac1": [
+      23,
+      48
+    ]
+  }
+}

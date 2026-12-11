@@ -1,0 +1,1883 @@
+dataset,horizon,strategy,week,event,model,automl_tier
+AEMO_NSW,1 step,ACF-MAAR,12,initial,huber,2a
+AEMO_NSW,1 step,ACF-MAAR,20,trigger,dependence,
+AEMO_NSW,1 step,ACF-MAAR,20,tier1,huber,
+AEMO_NSW,1 step,ACF-MAAR,32,tier2,huber,2a
+AEMO_NSW,1 step,ACF-MAAR,37,trigger,dependence,
+AEMO_NSW,1 step,ACF-MAAR,37,tier1,huber,
+AEMO_NSW,1 step,ACF-MAAR,49,tier2,bayes,2a
+AEMO_NSW,1 step,ACF-MAAR,61,trigger,dependence,
+AEMO_NSW,1 step,ACF-MAAR,61,tier1,bayes,
+AEMO_NSW,1 step,ACF-MAAR,73,tier2,huber,2a
+AEMO_NSW,1 step,ACF-MAAR,101,trigger,dependence,
+AEMO_NSW,1 step,ACF-MAAR,101,tier1,huber,
+AEMO_NSW,1 step,ACF-MAAR,113,tier2,bayes,2a
+AEMO_NSW,1 step,ACF-MAAR,129,trigger,dependence,
+AEMO_NSW,1 step,ACF-MAAR,129,tier1,bayes,
+AEMO_NSW,1 step,ACF-MAAR,141,tier2,ols,2a
+AEMO_NSW,1 step,Static (ACF lags),12,initial,huber,2a
+AEMO_NSW,1 step,Static (recent lags),12,initial,huber,2a
+AEMO_NSW,1 step,Periodic weekly,12,initial,huber,2a
+AEMO_NSW,1 step,Periodic weekly,12,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,13,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,14,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,15,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,16,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,17,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,18,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,19,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,20,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,21,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,22,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,23,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,24,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,25,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,26,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,27,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,28,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,29,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,30,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,31,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,32,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,33,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,34,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,35,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,36,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,37,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,38,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,39,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,40,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,41,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,42,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,43,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,44,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,45,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,46,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,47,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,48,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,49,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,50,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,51,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,52,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,53,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,54,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,55,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,56,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,57,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,58,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,59,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,60,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,61,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,62,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,63,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,64,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,65,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,66,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,67,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,68,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,69,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,70,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,71,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,72,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,73,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,74,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,75,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,76,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,77,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,78,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,79,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,80,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,81,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,82,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,83,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,84,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,85,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,86,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,87,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,88,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,89,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,90,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,91,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,92,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,93,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,94,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,95,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,96,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,97,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,98,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,99,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,100,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,101,tier2,lasso,2a
+AEMO_NSW,1 step,Periodic weekly,102,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,103,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,104,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,105,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,106,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,107,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,108,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,109,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,110,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,111,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,112,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,113,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,114,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,115,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,116,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,117,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,118,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,119,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,120,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,121,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,122,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,123,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,124,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,125,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,126,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,127,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,128,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,129,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,130,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,131,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,132,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,133,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,134,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,135,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,136,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,137,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,138,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,139,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,140,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,141,tier2,ols,2a
+AEMO_NSW,1 step,Periodic weekly,142,tier2,huber,2a
+AEMO_NSW,1 step,Periodic weekly,143,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,144,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,145,tier2,bayes,2a
+AEMO_NSW,1 step,Periodic weekly,146,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,147,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,148,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,149,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,150,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,151,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,152,tier2,ridge,2a
+AEMO_NSW,1 step,Periodic weekly,153,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,154,tier2,enet,2a
+AEMO_NSW,1 step,Periodic weekly,155,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",12,initial,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",20,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",20,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",32,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",37,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",37,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",49,tier2,bayes,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",61,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",61,tier1,bayes,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",73,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",101,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",101,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",113,tier2,bayes,2a
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",129,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",129,tier1,bayes,
+AEMO_NSW,1 step,"ACF-MAAR, ACF trigger only",141,tier2,ols,2a
+AEMO_NSW,1 step,"ACF-MAAR, ADWIN trigger only",12,initial,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",12,initial,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",20,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, no gate",20,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",37,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, no gate",37,tier2,ols,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",61,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, no gate",61,tier2,lasso,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",101,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, no gate",101,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, no gate",129,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, no gate",129,tier2,bayes,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",12,initial,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",20,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",20,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",32,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",37,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",37,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",49,tier2,lasso,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",61,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",61,tier1,lasso,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",73,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",101,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",101,tier1,huber,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",113,tier2,lasso,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",129,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",129,tier1,lasso,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags",141,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",12,initial,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",20,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",20,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",37,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",37,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",61,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",61,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",101,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",101,tier2,huber,2a
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",129,trigger,dependence,
+AEMO_NSW,1 step,"ACF-MAAR, recent lags, no gate",129,tier2,huber,2a
+AEMO_NSW,1 step,CUSUM-triggered,12,initial,huber,2a
+AEMO_NSW,1 step,CUSUM-triggered,57,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,57,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,59,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,59,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,61,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,61,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,73,tier2,huber,2a
+AEMO_NSW,1 step,CUSUM-triggered,102,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,102,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,103,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,103,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,104,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,104,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,107,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,107,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,116,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,116,tier1,huber,
+AEMO_NSW,1 step,CUSUM-triggered,128,tier2,ols,2a
+AEMO_NSW,1 step,CUSUM-triggered,146,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,146,tier1,ols,
+AEMO_NSW,1 step,CUSUM-triggered,149,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,149,tier1,ols,
+AEMO_NSW,1 step,CUSUM-triggered,152,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,152,tier1,ols,
+AEMO_NSW,1 step,CUSUM-triggered,155,trigger,dependence,
+AEMO_NSW,1 step,CUSUM-triggered,155,tier1,ols,
+AEMO_NSW,1 step,EWMA-ac1-triggered,12,initial,huber,2a
+AEMO_NSW,1 step,EWMA-ac1-triggered,13,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,13,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,19,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,19,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,21,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,21,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,22,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,22,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,25,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,25,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,32,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,32,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,44,tier2,ridge,2a
+AEMO_NSW,1 step,EWMA-ac1-triggered,45,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,45,tier1,ridge,
+AEMO_NSW,1 step,EWMA-ac1-triggered,52,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,52,tier1,ridge,
+AEMO_NSW,1 step,EWMA-ac1-triggered,56,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,56,tier1,ridge,
+AEMO_NSW,1 step,EWMA-ac1-triggered,59,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,59,tier1,ridge,
+AEMO_NSW,1 step,EWMA-ac1-triggered,60,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,60,tier1,ridge,
+AEMO_NSW,1 step,EWMA-ac1-triggered,72,tier2,huber,2a
+AEMO_NSW,1 step,EWMA-ac1-triggered,75,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,75,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,77,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,77,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,78,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,78,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,79,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,79,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,81,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,81,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,83,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,83,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,84,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,84,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,87,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,87,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,89,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,89,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,91,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,91,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,92,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,92,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,100,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,100,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,101,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,101,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,102,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,102,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,103,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,103,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,104,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,104,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,107,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,107,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,110,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,110,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,111,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,111,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,112,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,112,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,114,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,114,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,116,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,116,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,127,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,127,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,128,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,128,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,129,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,129,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,130,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,130,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,131,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,131,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,132,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,132,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,133,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,133,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,134,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,134,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,135,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,135,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,137,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,137,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,138,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,138,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,139,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,139,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,141,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,141,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,144,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,144,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,145,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,145,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,147,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,147,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,148,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,148,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,149,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,149,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,150,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,150,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,151,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,151,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,152,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,152,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,153,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,153,tier1,huber,
+AEMO_NSW,1 step,EWMA-ac1-triggered,155,trigger,dependence,
+AEMO_NSW,1 step,EWMA-ac1-triggered,155,tier1,huber,
+AEMO_NSW,1 step,Random trigger #1,12,initial,huber,2a
+AEMO_NSW,1 step,Random trigger #1,20,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,20,tier1,huber,
+AEMO_NSW,1 step,Random trigger #1,32,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #1,36,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,36,tier1,huber,
+AEMO_NSW,1 step,Random trigger #1,48,tier2,lasso,2a
+AEMO_NSW,1 step,Random trigger #1,77,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,77,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #1,80,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,80,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #1,92,tier2,ridge,2a
+AEMO_NSW,1 step,Random trigger #1,104,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,104,tier1,ridge,
+AEMO_NSW,1 step,Random trigger #1,116,tier2,ridge,2a
+AEMO_NSW,1 step,Random trigger #1,132,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #1,132,tier1,ridge,
+AEMO_NSW,1 step,Random trigger #1,144,tier2,ridge,2a
+AEMO_NSW,1 step,Random trigger #2,12,initial,huber,2a
+AEMO_NSW,1 step,Random trigger #2,86,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,86,tier1,huber,
+AEMO_NSW,1 step,Random trigger #2,87,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,87,tier1,huber,
+AEMO_NSW,1 step,Random trigger #2,99,tier2,lasso,2a
+AEMO_NSW,1 step,Random trigger #2,105,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,105,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #2,109,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,109,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #2,120,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,120,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #2,132,tier2,enet,2a
+AEMO_NSW,1 step,Random trigger #2,140,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #2,140,tier1,enet,
+AEMO_NSW,1 step,Random trigger #2,152,tier2,ridge,2a
+AEMO_NSW,1 step,Random trigger #3,12,initial,huber,2a
+AEMO_NSW,1 step,Random trigger #3,57,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,57,tier1,huber,
+AEMO_NSW,1 step,Random trigger #3,63,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,63,tier1,huber,
+AEMO_NSW,1 step,Random trigger #3,75,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #3,87,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,87,tier1,huber,
+AEMO_NSW,1 step,Random trigger #3,99,tier2,lasso,2a
+AEMO_NSW,1 step,Random trigger #3,137,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,137,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #3,143,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,143,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #3,153,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #3,153,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #4,12,initial,huber,2a
+AEMO_NSW,1 step,Random trigger #4,25,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,25,tier1,huber,
+AEMO_NSW,1 step,Random trigger #4,37,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #4,59,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,59,tier1,huber,
+AEMO_NSW,1 step,Random trigger #4,66,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,66,tier1,huber,
+AEMO_NSW,1 step,Random trigger #4,71,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,71,tier1,huber,
+AEMO_NSW,1 step,Random trigger #4,72,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,72,tier1,huber,
+AEMO_NSW,1 step,Random trigger #4,84,tier2,lasso,2a
+AEMO_NSW,1 step,Random trigger #4,130,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #4,130,tier1,lasso,
+AEMO_NSW,1 step,Random trigger #4,142,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #5,12,initial,huber,2a
+AEMO_NSW,1 step,Random trigger #5,15,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,15,tier1,huber,
+AEMO_NSW,1 step,Random trigger #5,27,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #5,55,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,55,tier1,huber,
+AEMO_NSW,1 step,Random trigger #5,67,tier2,huber,2a
+AEMO_NSW,1 step,Random trigger #5,125,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,125,tier1,huber,
+AEMO_NSW,1 step,Random trigger #5,137,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,137,tier1,huber,
+AEMO_NSW,1 step,Random trigger #5,149,tier2,enet,2a
+AEMO_NSW,1 step,Random trigger #5,150,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,150,tier1,enet,
+AEMO_NSW,1 step,Random trigger #5,152,trigger,dependence,
+AEMO_NSW,1 step,Random trigger #5,152,tier1,enet,
+AEMO_NSW,1 step,DLinear (Phase I fit),12,dlinear_lr,0,
+AEMO_NSW,1 step,Online DLinear,12,dlinear_lr,1e-06,
+AEMO_NSW,1 day,ACF-MAAR,12,initial,pa,2b
+AEMO_NSW,1 day,ACF-MAAR,20,trigger,dependence,
+AEMO_NSW,1 day,ACF-MAAR,20,tier1,pa,
+AEMO_NSW,1 day,ACF-MAAR,32,tier2,huber,2a
+AEMO_NSW,1 day,ACF-MAAR,37,trigger,dependence,
+AEMO_NSW,1 day,ACF-MAAR,37,tier1,huber,
+AEMO_NSW,1 day,ACF-MAAR,49,tier2,omp,2a
+AEMO_NSW,1 day,ACF-MAAR,61,trigger,dependence,
+AEMO_NSW,1 day,ACF-MAAR,61,tier1,omp,
+AEMO_NSW,1 day,ACF-MAAR,73,tier2,extratrees,2b
+AEMO_NSW,1 day,ACF-MAAR,101,trigger,dependence,
+AEMO_NSW,1 day,ACF-MAAR,101,tier1,extratrees,
+AEMO_NSW,1 day,ACF-MAAR,113,tier2,extratrees,2b
+AEMO_NSW,1 day,ACF-MAAR,129,trigger,dependence,
+AEMO_NSW,1 day,ACF-MAAR,129,tier1,extratrees,
+AEMO_NSW,1 day,ACF-MAAR,141,tier2,pa,2a
+AEMO_NSW,1 day,Static (ACF lags),12,initial,pa,2b
+AEMO_NSW,1 day,Static (recent lags),12,initial,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,12,initial,pa,2b
+AEMO_NSW,1 day,Periodic weekly,12,tier2,pa,2b
+AEMO_NSW,1 day,Periodic weekly,13,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,14,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,15,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,16,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,17,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,18,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,19,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,20,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,21,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,22,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,23,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,24,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,25,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,26,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,27,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,28,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,29,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,30,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,31,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,32,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,33,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,34,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,35,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,36,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,37,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,38,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,39,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,40,tier2,lasso,2a
+AEMO_NSW,1 day,Periodic weekly,41,tier2,lasso,2a
+AEMO_NSW,1 day,Periodic weekly,42,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,43,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,44,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,45,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,46,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,47,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,48,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,49,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,50,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,51,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,52,tier2,ols,2b
+AEMO_NSW,1 day,Periodic weekly,53,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,54,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,55,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,56,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,57,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,58,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,59,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,60,tier2,pa,2b
+AEMO_NSW,1 day,Periodic weekly,61,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,62,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,63,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,64,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,65,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,66,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,67,tier2,lasso,2a
+AEMO_NSW,1 day,Periodic weekly,68,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,69,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,70,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,71,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,72,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,73,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,74,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,75,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,76,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,77,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,78,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,79,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,80,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,81,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,82,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,83,tier2,pa,2a
+AEMO_NSW,1 day,Periodic weekly,84,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,85,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,86,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,87,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,88,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,89,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,90,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,91,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,92,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,93,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,94,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,95,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,96,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,97,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,98,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,99,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,100,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,101,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,102,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,103,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,104,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,105,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,106,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,107,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,108,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,109,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,110,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,111,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,112,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,113,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,114,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,115,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,116,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,117,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,118,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,119,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,120,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,121,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,122,tier2,bayes,2b
+AEMO_NSW,1 day,Periodic weekly,123,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,124,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,125,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,126,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,127,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,128,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,129,tier2,huber,2b
+AEMO_NSW,1 day,Periodic weekly,130,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,131,tier2,omp,2b
+AEMO_NSW,1 day,Periodic weekly,132,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,133,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,134,tier2,lasso,2a
+AEMO_NSW,1 day,Periodic weekly,135,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,136,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,137,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,138,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,139,tier2,lasso,2a
+AEMO_NSW,1 day,Periodic weekly,140,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,141,tier2,pa,2a
+AEMO_NSW,1 day,Periodic weekly,142,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,143,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,144,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,145,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,146,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,147,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,148,tier2,ridge,2a
+AEMO_NSW,1 day,Periodic weekly,149,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,150,tier2,huber,2a
+AEMO_NSW,1 day,Periodic weekly,151,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,152,tier2,bayes,2a
+AEMO_NSW,1 day,Periodic weekly,153,tier2,omp,2a
+AEMO_NSW,1 day,Periodic weekly,154,tier2,extratrees,2b
+AEMO_NSW,1 day,Periodic weekly,155,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",12,initial,pa,2b
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",20,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",20,tier1,pa,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",32,tier2,huber,2a
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",37,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",37,tier1,huber,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",49,tier2,omp,2a
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",61,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",61,tier1,omp,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",73,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",101,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",101,tier1,extratrees,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",113,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",129,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",129,tier1,extratrees,
+AEMO_NSW,1 day,"ACF-MAAR, ACF trigger only",141,tier2,pa,2a
+AEMO_NSW,1 day,"ACF-MAAR, ADWIN trigger only",12,initial,pa,2b
+AEMO_NSW,1 day,"ACF-MAAR, ADWIN trigger only",63,trigger,ADWIN,
+AEMO_NSW,1 day,"ACF-MAAR, ADWIN trigger only",63,tier1,pa,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",12,initial,pa,2b
+AEMO_NSW,1 day,"ACF-MAAR, no gate",20,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",20,tier2,huber,2b
+AEMO_NSW,1 day,"ACF-MAAR, no gate",37,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",37,tier2,pa,2b
+AEMO_NSW,1 day,"ACF-MAAR, no gate",61,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",61,tier2,forest,2b
+AEMO_NSW,1 day,"ACF-MAAR, no gate",101,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",101,tier2,forest,2b
+AEMO_NSW,1 day,"ACF-MAAR, no gate",129,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, no gate",129,tier2,knn,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",12,initial,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",20,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",20,tier1,extratrees,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",32,tier2,huber,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",37,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",37,tier1,huber,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",49,tier2,bayes,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",61,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",61,tier1,bayes,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",73,tier2,huber,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",101,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",101,tier1,huber,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",113,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",129,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",129,tier1,extratrees,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags",141,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",12,initial,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",20,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",20,tier2,huber,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",37,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",37,tier2,extratrees,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",61,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",61,tier2,forest,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",101,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",101,tier2,pa,2b
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",129,trigger,dependence,
+AEMO_NSW,1 day,"ACF-MAAR, recent lags, no gate",129,tier2,huber,2b
+AEMO_NSW,1 day,CUSUM-triggered,12,initial,pa,2b
+AEMO_NSW,1 day,CUSUM-triggered,57,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,57,tier1,pa,
+AEMO_NSW,1 day,CUSUM-triggered,59,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,59,tier1,pa,
+AEMO_NSW,1 day,CUSUM-triggered,61,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,61,tier1,pa,
+AEMO_NSW,1 day,CUSUM-triggered,73,tier2,extratrees,2b
+AEMO_NSW,1 day,CUSUM-triggered,102,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,102,tier1,extratrees,
+AEMO_NSW,1 day,CUSUM-triggered,103,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,103,tier1,extratrees,
+AEMO_NSW,1 day,CUSUM-triggered,104,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,104,tier1,extratrees,
+AEMO_NSW,1 day,CUSUM-triggered,107,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,107,tier1,extratrees,
+AEMO_NSW,1 day,CUSUM-triggered,116,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,116,tier1,extratrees,
+AEMO_NSW,1 day,CUSUM-triggered,128,tier2,huber,2b
+AEMO_NSW,1 day,CUSUM-triggered,146,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,146,tier1,huber,
+AEMO_NSW,1 day,CUSUM-triggered,149,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,149,tier1,huber,
+AEMO_NSW,1 day,CUSUM-triggered,152,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,152,tier1,huber,
+AEMO_NSW,1 day,CUSUM-triggered,155,trigger,dependence,
+AEMO_NSW,1 day,CUSUM-triggered,155,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,12,initial,pa,2b
+AEMO_NSW,1 day,EWMA-ac1-triggered,13,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,13,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,19,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,19,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,21,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,21,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,22,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,22,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,25,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,25,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,32,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,32,tier1,pa,
+AEMO_NSW,1 day,EWMA-ac1-triggered,44,tier2,huber,2a
+AEMO_NSW,1 day,EWMA-ac1-triggered,45,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,45,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,52,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,52,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,56,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,56,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,59,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,59,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,60,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,60,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,72,tier2,huber,2b
+AEMO_NSW,1 day,EWMA-ac1-triggered,75,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,75,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,77,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,77,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,78,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,78,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,79,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,79,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,81,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,81,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,83,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,83,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,84,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,84,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,87,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,87,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,89,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,89,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,91,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,91,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,92,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,92,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,100,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,100,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,101,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,101,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,102,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,102,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,103,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,103,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,104,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,104,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,107,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,107,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,110,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,110,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,111,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,111,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,112,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,112,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,114,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,114,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,116,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,116,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,127,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,127,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,128,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,128,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,129,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,129,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,130,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,130,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,131,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,131,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,132,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,132,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,133,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,133,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,134,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,134,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,135,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,135,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,137,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,137,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,138,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,138,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,139,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,139,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,141,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,141,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,144,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,144,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,145,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,145,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,147,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,147,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,148,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,148,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,149,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,149,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,150,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,150,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,151,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,151,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,152,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,152,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,153,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,153,tier1,huber,
+AEMO_NSW,1 day,EWMA-ac1-triggered,155,trigger,dependence,
+AEMO_NSW,1 day,EWMA-ac1-triggered,155,tier1,huber,
+AEMO_NSW,1 day,Random trigger #1,12,initial,pa,2b
+AEMO_NSW,1 day,Random trigger #1,20,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,20,tier1,pa,
+AEMO_NSW,1 day,Random trigger #1,32,tier2,huber,2a
+AEMO_NSW,1 day,Random trigger #1,36,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,36,tier1,huber,
+AEMO_NSW,1 day,Random trigger #1,48,tier2,omp,2a
+AEMO_NSW,1 day,Random trigger #1,77,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,77,tier1,omp,
+AEMO_NSW,1 day,Random trigger #1,80,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,80,tier1,omp,
+AEMO_NSW,1 day,Random trigger #1,92,tier2,huber,2b
+AEMO_NSW,1 day,Random trigger #1,104,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,104,tier1,huber,
+AEMO_NSW,1 day,Random trigger #1,116,tier2,extratrees,2b
+AEMO_NSW,1 day,Random trigger #1,132,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #1,132,tier1,extratrees,
+AEMO_NSW,1 day,Random trigger #1,144,tier2,extratrees,2b
+AEMO_NSW,1 day,Random trigger #2,12,initial,pa,2b
+AEMO_NSW,1 day,Random trigger #2,63,trigger,ADWIN,
+AEMO_NSW,1 day,Random trigger #2,63,tier1,pa,
+AEMO_NSW,1 day,Random trigger #2,86,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,86,tier1,pa,
+AEMO_NSW,1 day,Random trigger #2,87,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,87,tier1,pa,
+AEMO_NSW,1 day,Random trigger #2,99,tier2,bayes,2a
+AEMO_NSW,1 day,Random trigger #2,105,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,105,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #2,109,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,109,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #2,120,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,120,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #2,132,tier2,huber,2a
+AEMO_NSW,1 day,Random trigger #2,140,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #2,140,tier1,huber,
+AEMO_NSW,1 day,Random trigger #2,152,tier2,bayes,2a
+AEMO_NSW,1 day,Random trigger #3,12,initial,pa,2b
+AEMO_NSW,1 day,Random trigger #3,57,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,57,tier1,pa,
+AEMO_NSW,1 day,Random trigger #3,63,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,63,tier1,pa,
+AEMO_NSW,1 day,Random trigger #3,75,tier2,huber,2b
+AEMO_NSW,1 day,Random trigger #3,87,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,87,tier1,huber,
+AEMO_NSW,1 day,Random trigger #3,99,tier2,bayes,2a
+AEMO_NSW,1 day,Random trigger #3,137,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,137,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #3,143,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,143,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #3,153,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #3,153,tier1,bayes,
+AEMO_NSW,1 day,Random trigger #4,12,initial,pa,2b
+AEMO_NSW,1 day,Random trigger #4,25,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,25,tier1,pa,
+AEMO_NSW,1 day,Random trigger #4,37,tier2,omp,2a
+AEMO_NSW,1 day,Random trigger #4,59,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,59,tier1,omp,
+AEMO_NSW,1 day,Random trigger #4,66,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,66,tier1,omp,
+AEMO_NSW,1 day,Random trigger #4,71,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,71,tier1,omp,
+AEMO_NSW,1 day,Random trigger #4,72,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,72,tier1,omp,
+AEMO_NSW,1 day,Random trigger #4,84,tier2,huber,2a
+AEMO_NSW,1 day,Random trigger #4,130,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #4,130,tier1,huber,
+AEMO_NSW,1 day,Random trigger #4,142,tier2,extratrees,2b
+AEMO_NSW,1 day,Random trigger #5,12,initial,pa,2b
+AEMO_NSW,1 day,Random trigger #5,15,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,15,tier1,pa,
+AEMO_NSW,1 day,Random trigger #5,27,tier2,extratrees,2b
+AEMO_NSW,1 day,Random trigger #5,55,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,55,tier1,extratrees,
+AEMO_NSW,1 day,Random trigger #5,67,tier2,lasso,2a
+AEMO_NSW,1 day,Random trigger #5,125,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,125,tier1,lasso,
+AEMO_NSW,1 day,Random trigger #5,137,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,137,tier1,lasso,
+AEMO_NSW,1 day,Random trigger #5,149,tier2,extratrees,2b
+AEMO_NSW,1 day,Random trigger #5,150,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,150,tier1,extratrees,
+AEMO_NSW,1 day,Random trigger #5,152,trigger,dependence,
+AEMO_NSW,1 day,Random trigger #5,152,tier1,extratrees,
+AEMO_NSW,1 day,DLinear (Phase I fit),12,dlinear_lr,0,
+AEMO_NSW,1 day,Online DLinear,12,dlinear_lr,1e-06,
+Household,1 step,ACF-MAAR,12,initial,extratrees,2b
+Household,1 step,ACF-MAAR,28,trigger,dependence,
+Household,1 step,ACF-MAAR,28,tier1,extratrees,
+Household,1 step,ACF-MAAR,40,tier2,forest,2b
+Household,1 step,ACF-MAAR,64,trigger,dependence,
+Household,1 step,ACF-MAAR,64,tier1,forest,
+Household,1 step,ACF-MAAR,76,tier2,extratrees,2b
+Household,1 step,ACF-MAAR,86,trigger,dependence,
+Household,1 step,ACF-MAAR,86,tier1,extratrees,
+Household,1 step,ACF-MAAR,98,tier2,extratrees,2b
+Household,1 step,Static (ACF lags),12,initial,extratrees,2b
+Household,1 step,Static (recent lags),12,initial,extratrees,2b
+Household,1 step,Periodic weekly,12,initial,extratrees,2b
+Household,1 step,Periodic weekly,12,tier2,extratrees,2b
+Household,1 step,Periodic weekly,13,tier2,extratrees,2b
+Household,1 step,Periodic weekly,14,tier2,extratrees,2b
+Household,1 step,Periodic weekly,15,tier2,extratrees,2b
+Household,1 step,Periodic weekly,16,tier2,forest,2b
+Household,1 step,Periodic weekly,17,tier2,forest,2b
+Household,1 step,Periodic weekly,18,tier2,forest,2b
+Household,1 step,Periodic weekly,19,tier2,forest,2b
+Household,1 step,Periodic weekly,20,tier2,forest,2b
+Household,1 step,Periodic weekly,21,tier2,forest,2b
+Household,1 step,Periodic weekly,22,tier2,forest,2b
+Household,1 step,Periodic weekly,23,tier2,forest,2b
+Household,1 step,Periodic weekly,24,tier2,forest,2b
+Household,1 step,Periodic weekly,25,tier2,forest,2b
+Household,1 step,Periodic weekly,26,tier2,extratrees,2b
+Household,1 step,Periodic weekly,27,tier2,extratrees,2b
+Household,1 step,Periodic weekly,28,tier2,extratrees,2b
+Household,1 step,Periodic weekly,29,tier2,forest,2b
+Household,1 step,Periodic weekly,30,tier2,forest,2b
+Household,1 step,Periodic weekly,31,tier2,extratrees,2b
+Household,1 step,Periodic weekly,32,tier2,forest,2b
+Household,1 step,Periodic weekly,33,tier2,extratrees,2b
+Household,1 step,Periodic weekly,34,tier2,extratrees,2b
+Household,1 step,Periodic weekly,35,tier2,forest,2b
+Household,1 step,Periodic weekly,36,tier2,forest,2b
+Household,1 step,Periodic weekly,37,tier2,forest,2b
+Household,1 step,Periodic weekly,38,tier2,forest,2b
+Household,1 step,Periodic weekly,39,tier2,forest,2b
+Household,1 step,Periodic weekly,40,tier2,forest,2b
+Household,1 step,Periodic weekly,41,tier2,forest,2b
+Household,1 step,Periodic weekly,42,tier2,forest,2b
+Household,1 step,Periodic weekly,43,tier2,forest,2b
+Household,1 step,Periodic weekly,44,tier2,extratrees,2b
+Household,1 step,Periodic weekly,45,tier2,forest,2b
+Household,1 step,Periodic weekly,46,tier2,forest,2b
+Household,1 step,Periodic weekly,47,tier2,forest,2b
+Household,1 step,Periodic weekly,48,tier2,forest,2b
+Household,1 step,Periodic weekly,49,tier2,forest,2b
+Household,1 step,Periodic weekly,50,tier2,forest,2b
+Household,1 step,Periodic weekly,51,tier2,forest,2b
+Household,1 step,Periodic weekly,52,tier2,forest,2b
+Household,1 step,Periodic weekly,53,tier2,forest,2b
+Household,1 step,Periodic weekly,54,tier2,extratrees,2b
+Household,1 step,Periodic weekly,55,tier2,extratrees,2b
+Household,1 step,Periodic weekly,56,tier2,extratrees,2b
+Household,1 step,Periodic weekly,57,tier2,extratrees,2b
+Household,1 step,Periodic weekly,58,tier2,huber,2b
+Household,1 step,Periodic weekly,59,tier2,huber,2b
+Household,1 step,Periodic weekly,60,tier2,huber,2b
+Household,1 step,Periodic weekly,61,tier2,huber,2b
+Household,1 step,Periodic weekly,62,tier2,huber,2b
+Household,1 step,Periodic weekly,63,tier2,huber,2b
+Household,1 step,Periodic weekly,64,tier2,huber,2b
+Household,1 step,Periodic weekly,65,tier2,huber,2b
+Household,1 step,Periodic weekly,66,tier2,forest,2b
+Household,1 step,Periodic weekly,67,tier2,huber,2b
+Household,1 step,Periodic weekly,68,tier2,huber,2b
+Household,1 step,Periodic weekly,69,tier2,extratrees,2b
+Household,1 step,Periodic weekly,70,tier2,extratrees,2b
+Household,1 step,Periodic weekly,71,tier2,extratrees,2b
+Household,1 step,Periodic weekly,72,tier2,extratrees,2b
+Household,1 step,Periodic weekly,73,tier2,extratrees,2b
+Household,1 step,Periodic weekly,74,tier2,extratrees,2b
+Household,1 step,Periodic weekly,75,tier2,extratrees,2b
+Household,1 step,Periodic weekly,76,tier2,extratrees,2b
+Household,1 step,Periodic weekly,77,tier2,extratrees,2b
+Household,1 step,Periodic weekly,78,tier2,extratrees,2b
+Household,1 step,Periodic weekly,79,tier2,extratrees,2b
+Household,1 step,Periodic weekly,80,tier2,extratrees,2b
+Household,1 step,Periodic weekly,81,tier2,extratrees,2b
+Household,1 step,Periodic weekly,82,tier2,forest,2b
+Household,1 step,Periodic weekly,83,tier2,forest,2b
+Household,1 step,Periodic weekly,84,tier2,forest,2b
+Household,1 step,Periodic weekly,85,tier2,forest,2b
+Household,1 step,Periodic weekly,86,tier2,forest,2b
+Household,1 step,Periodic weekly,87,tier2,forest,2b
+Household,1 step,Periodic weekly,88,tier2,forest,2b
+Household,1 step,Periodic weekly,89,tier2,forest,2b
+Household,1 step,Periodic weekly,90,tier2,forest,2b
+Household,1 step,Periodic weekly,91,tier2,forest,2b
+Household,1 step,Periodic weekly,92,tier2,forest,2b
+Household,1 step,Periodic weekly,93,tier2,forest,2b
+Household,1 step,Periodic weekly,94,tier2,forest,2b
+Household,1 step,Periodic weekly,95,tier2,extratrees,2b
+Household,1 step,Periodic weekly,96,tier2,forest,2b
+Household,1 step,Periodic weekly,97,tier2,forest,2b
+Household,1 step,Periodic weekly,98,tier2,extratrees,2b
+Household,1 step,Periodic weekly,99,tier2,forest,2b
+Household,1 step,Periodic weekly,100,tier2,extratrees,2b
+Household,1 step,Periodic weekly,101,tier2,extratrees,2b
+Household,1 step,Periodic weekly,102,tier2,extratrees,2b
+Household,1 step,Periodic weekly,103,tier2,extratrees,2b
+Household,1 step,Periodic weekly,104,tier2,extratrees,2b
+Household,1 step,Periodic weekly,105,tier2,extratrees,2b
+Household,1 step,Periodic weekly,106,tier2,forest,2b
+Household,1 step,Periodic weekly,107,tier2,forest,2b
+Household,1 step,Periodic weekly,108,tier2,forest,2b
+Household,1 step,Periodic weekly,109,tier2,forest,2b
+Household,1 step,Periodic weekly,110,tier2,forest,2b
+Household,1 step,Periodic weekly,111,tier2,forest,2b
+Household,1 step,Periodic weekly,112,tier2,forest,2b
+Household,1 step,Periodic weekly,113,tier2,extratrees,2b
+Household,1 step,Periodic weekly,114,tier2,extratrees,2b
+Household,1 step,Periodic weekly,115,tier2,extratrees,2b
+Household,1 step,Periodic weekly,116,tier2,extratrees,2b
+Household,1 step,Periodic weekly,117,tier2,extratrees,2b
+Household,1 step,Periodic weekly,118,tier2,extratrees,2b
+Household,1 step,Periodic weekly,119,tier2,extratrees,2b
+Household,1 step,Periodic weekly,120,tier2,extratrees,2b
+Household,1 step,Periodic weekly,121,tier2,extratrees,2b
+Household,1 step,Periodic weekly,122,tier2,huber,2b
+Household,1 step,Periodic weekly,123,tier2,extratrees,2b
+Household,1 step,Periodic weekly,124,tier2,extratrees,2b
+Household,1 step,Periodic weekly,125,tier2,extratrees,2b
+Household,1 step,Periodic weekly,126,tier2,huber,2b
+Household,1 step,Periodic weekly,127,tier2,extratrees,2b
+Household,1 step,Periodic weekly,128,tier2,extratrees,2b
+Household,1 step,Periodic weekly,129,tier2,extratrees,2b
+Household,1 step,Periodic weekly,130,tier2,extratrees,2b
+Household,1 step,Periodic weekly,131,tier2,extratrees,2b
+Household,1 step,Periodic weekly,132,tier2,forest,2b
+Household,1 step,Periodic weekly,133,tier2,extratrees,2b
+Household,1 step,Periodic weekly,134,tier2,forest,2b
+Household,1 step,Periodic weekly,135,tier2,forest,2b
+Household,1 step,Periodic weekly,136,tier2,forest,2b
+Household,1 step,Periodic weekly,137,tier2,forest,2b
+Household,1 step,Periodic weekly,138,tier2,forest,2b
+Household,1 step,Periodic weekly,139,tier2,forest,2b
+Household,1 step,Periodic weekly,140,tier2,forest,2b
+Household,1 step,Periodic weekly,141,tier2,forest,2b
+Household,1 step,Periodic weekly,142,tier2,forest,2b
+Household,1 step,Periodic weekly,143,tier2,forest,2b
+Household,1 step,Periodic weekly,144,tier2,forest,2b
+Household,1 step,Periodic weekly,145,tier2,forest,2b
+Household,1 step,Periodic weekly,146,tier2,forest,2b
+Household,1 step,Periodic weekly,147,tier2,forest,2b
+Household,1 step,Periodic weekly,148,tier2,forest,2b
+Household,1 step,Periodic weekly,149,tier2,forest,2b
+Household,1 step,Periodic weekly,150,tier2,extratrees,2b
+Household,1 step,Periodic weekly,151,tier2,extratrees,2b
+Household,1 step,Periodic weekly,152,tier2,extratrees,2b
+Household,1 step,Periodic weekly,153,tier2,extratrees,2b
+Household,1 step,Periodic weekly,154,tier2,extratrees,2b
+Household,1 step,Periodic weekly,155,tier2,extratrees,2b
+Household,1 step,Periodic weekly,156,tier2,extratrees,2b
+Household,1 step,Periodic weekly,157,tier2,extratrees,2b
+Household,1 step,Periodic weekly,158,tier2,extratrees,2b
+Household,1 step,Periodic weekly,159,tier2,extratrees,2b
+Household,1 step,Periodic weekly,160,tier2,extratrees,2b
+Household,1 step,Periodic weekly,161,tier2,extratrees,2b
+Household,1 step,Periodic weekly,162,tier2,extratrees,2b
+Household,1 step,Periodic weekly,163,tier2,extratrees,2b
+Household,1 step,Periodic weekly,164,tier2,extratrees,2b
+Household,1 step,Periodic weekly,165,tier2,extratrees,2b
+Household,1 step,Periodic weekly,166,tier2,extratrees,2b
+Household,1 step,Periodic weekly,167,tier2,extratrees,2b
+Household,1 step,Periodic weekly,168,tier2,extratrees,2b
+Household,1 step,Periodic weekly,169,tier2,forest,2b
+Household,1 step,Periodic weekly,170,tier2,forest,2b
+Household,1 step,Periodic weekly,171,tier2,extratrees,2b
+Household,1 step,Periodic weekly,172,tier2,extratrees,2b
+Household,1 step,Periodic weekly,173,tier2,extratrees,2b
+Household,1 step,Periodic weekly,174,tier2,extratrees,2b
+Household,1 step,Periodic weekly,175,tier2,extratrees,2b
+Household,1 step,Periodic weekly,176,tier2,extratrees,2b
+Household,1 step,Periodic weekly,177,tier2,extratrees,2b
+Household,1 step,Periodic weekly,178,tier2,extratrees,2b
+Household,1 step,Periodic weekly,179,tier2,extratrees,2b
+Household,1 step,Periodic weekly,180,tier2,extratrees,2b
+Household,1 step,Periodic weekly,181,tier2,extratrees,2b
+Household,1 step,Periodic weekly,182,tier2,extratrees,2b
+Household,1 step,Periodic weekly,183,tier2,extratrees,2b
+Household,1 step,Periodic weekly,184,tier2,extratrees,2b
+Household,1 step,Periodic weekly,185,tier2,forest,2b
+Household,1 step,Periodic weekly,186,tier2,forest,2b
+Household,1 step,Periodic weekly,187,tier2,forest,2b
+Household,1 step,Periodic weekly,188,tier2,forest,2b
+Household,1 step,Periodic weekly,189,tier2,forest,2b
+Household,1 step,Periodic weekly,190,tier2,forest,2b
+Household,1 step,Periodic weekly,191,tier2,forest,2b
+Household,1 step,Periodic weekly,192,tier2,forest,2b
+Household,1 step,Periodic weekly,193,tier2,forest,2b
+Household,1 step,Periodic weekly,194,tier2,forest,2b
+Household,1 step,Periodic weekly,195,tier2,forest,2b
+Household,1 step,Periodic weekly,196,tier2,forest,2b
+Household,1 step,Periodic weekly,197,tier2,forest,2b
+Household,1 step,Periodic weekly,198,tier2,forest,2b
+Household,1 step,Periodic weekly,199,tier2,forest,2b
+Household,1 step,Periodic weekly,200,tier2,extratrees,2b
+Household,1 step,Periodic weekly,201,tier2,extratrees,2b
+Household,1 step,Periodic weekly,202,tier2,extratrees,2b
+Household,1 step,Periodic weekly,203,tier2,extratrees,2b
+Household,1 step,Periodic weekly,204,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, ACF trigger only",12,initial,extratrees,2b
+Household,1 step,"ACF-MAAR, ACF trigger only",28,trigger,dependence,
+Household,1 step,"ACF-MAAR, ACF trigger only",28,tier1,extratrees,
+Household,1 step,"ACF-MAAR, ACF trigger only",40,tier2,forest,2b
+Household,1 step,"ACF-MAAR, ACF trigger only",64,trigger,dependence,
+Household,1 step,"ACF-MAAR, ACF trigger only",64,tier1,forest,
+Household,1 step,"ACF-MAAR, ACF trigger only",76,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, ACF trigger only",86,trigger,dependence,
+Household,1 step,"ACF-MAAR, ACF trigger only",86,tier1,extratrees,
+Household,1 step,"ACF-MAAR, ACF trigger only",98,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, ADWIN trigger only",12,initial,extratrees,2b
+Household,1 step,"ACF-MAAR, no gate",12,initial,extratrees,2b
+Household,1 step,"ACF-MAAR, no gate",28,trigger,dependence,
+Household,1 step,"ACF-MAAR, no gate",28,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, no gate",64,trigger,dependence,
+Household,1 step,"ACF-MAAR, no gate",64,tier2,forest,2b
+Household,1 step,"ACF-MAAR, no gate",86,trigger,dependence,
+Household,1 step,"ACF-MAAR, no gate",86,tier2,forest,2b
+Household,1 step,"ACF-MAAR, recent lags",12,initial,extratrees,2b
+Household,1 step,"ACF-MAAR, recent lags",28,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags",28,tier1,extratrees,
+Household,1 step,"ACF-MAAR, recent lags",40,tier2,forest,2b
+Household,1 step,"ACF-MAAR, recent lags",64,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags",64,tier1,forest,
+Household,1 step,"ACF-MAAR, recent lags",76,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, recent lags",86,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags",86,tier1,extratrees,
+Household,1 step,"ACF-MAAR, recent lags",98,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, recent lags, no gate",12,initial,extratrees,2b
+Household,1 step,"ACF-MAAR, recent lags, no gate",28,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags, no gate",28,tier2,extratrees,2b
+Household,1 step,"ACF-MAAR, recent lags, no gate",64,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags, no gate",64,tier2,forest,2b
+Household,1 step,"ACF-MAAR, recent lags, no gate",86,trigger,dependence,
+Household,1 step,"ACF-MAAR, recent lags, no gate",86,tier2,forest,2b
+Household,1 step,CUSUM-triggered,12,initial,extratrees,2b
+Household,1 step,CUSUM-triggered,54,trigger,dependence,
+Household,1 step,CUSUM-triggered,54,tier1,extratrees,
+Household,1 step,CUSUM-triggered,66,tier2,forest,2b
+Household,1 step,CUSUM-triggered,96,trigger,dependence,
+Household,1 step,CUSUM-triggered,96,tier1,forest,
+Household,1 step,CUSUM-triggered,101,trigger,dependence,
+Household,1 step,CUSUM-triggered,101,tier1,forest,
+Household,1 step,CUSUM-triggered,113,tier2,extratrees,2b
+Household,1 step,CUSUM-triggered,114,trigger,dependence,
+Household,1 step,CUSUM-triggered,114,tier1,extratrees,
+Household,1 step,CUSUM-triggered,126,tier2,huber,2b
+Household,1 step,EWMA-ac1-triggered,12,initial,extratrees,2b
+Household,1 step,EWMA-ac1-triggered,35,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,35,tier1,extratrees,
+Household,1 step,EWMA-ac1-triggered,36,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,36,tier1,extratrees,
+Household,1 step,EWMA-ac1-triggered,48,tier2,forest,2b
+Household,1 step,EWMA-ac1-triggered,50,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,50,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,58,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,58,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,70,tier2,extratrees,2b
+Household,1 step,EWMA-ac1-triggered,76,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,76,tier1,extratrees,
+Household,1 step,EWMA-ac1-triggered,81,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,81,tier1,extratrees,
+Household,1 step,EWMA-ac1-triggered,93,tier2,forest,2b
+Household,1 step,EWMA-ac1-triggered,95,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,95,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,99,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,99,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,111,tier2,forest,2b
+Household,1 step,EWMA-ac1-triggered,120,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,120,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,132,tier2,forest,2b
+Household,1 step,EWMA-ac1-triggered,153,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,153,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,154,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,154,tier1,forest,
+Household,1 step,EWMA-ac1-triggered,166,tier2,extratrees,2b
+Household,1 step,EWMA-ac1-triggered,173,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,173,tier1,extratrees,
+Household,1 step,EWMA-ac1-triggered,185,tier2,forest,2b
+Household,1 step,EWMA-ac1-triggered,193,trigger,dependence,
+Household,1 step,EWMA-ac1-triggered,193,tier1,forest,
+Household,1 step,Random trigger #1,12,initial,extratrees,2b
+Household,1 step,Random trigger #1,19,trigger,dependence,
+Household,1 step,Random trigger #1,19,tier1,extratrees,
+Household,1 step,Random trigger #1,31,tier2,extratrees,2b
+Household,1 step,Random trigger #1,33,trigger,dependence,
+Household,1 step,Random trigger #1,33,tier1,extratrees,
+Household,1 step,Random trigger #1,45,tier2,forest,2b
+Household,1 step,Random trigger #1,73,trigger,dependence,
+Household,1 step,Random trigger #1,73,tier1,forest,
+Household,1 step,Random trigger #1,85,tier2,forest,2b
+Household,1 step,Random trigger #2,12,initial,extratrees,2b
+Household,1 step,Random trigger #2,83,trigger,dependence,
+Household,1 step,Random trigger #2,83,tier1,extratrees,
+Household,1 step,Random trigger #2,95,tier2,extratrees,2b
+Household,1 step,Random trigger #2,96,trigger,dependence,
+Household,1 step,Random trigger #2,96,tier1,extratrees,
+Household,1 step,Random trigger #2,108,tier2,forest,2b
+Household,1 step,Random trigger #2,120,trigger,dependence,
+Household,1 step,Random trigger #2,120,tier1,forest,
+Household,1 step,Random trigger #2,132,tier2,forest,2b
+Household,1 step,Random trigger #3,12,initial,extratrees,2b
+Household,1 step,Random trigger #3,152,trigger,dependence,
+Household,1 step,Random trigger #3,152,tier1,extratrees,
+Household,1 step,Random trigger #3,154,trigger,dependence,
+Household,1 step,Random trigger #3,154,tier1,extratrees,
+Household,1 step,Random trigger #3,161,trigger,dependence,
+Household,1 step,Random trigger #3,161,tier1,extratrees,
+Household,1 step,Random trigger #3,173,tier2,extratrees,2b
+Household,1 step,Random trigger #4,12,initial,extratrees,2b
+Household,1 step,Random trigger #4,50,trigger,dependence,
+Household,1 step,Random trigger #4,50,tier1,extratrees,
+Household,1 step,Random trigger #4,62,tier2,huber,2b
+Household,1 step,Random trigger #4,88,trigger,dependence,
+Household,1 step,Random trigger #4,88,tier1,huber,
+Household,1 step,Random trigger #4,100,tier2,extratrees,2b
+Household,1 step,Random trigger #4,139,trigger,ADWIN,
+Household,1 step,Random trigger #4,139,tier1,extratrees,
+Household,1 step,Random trigger #4,196,trigger,dependence,
+Household,1 step,Random trigger #4,196,tier1,extratrees,
+Household,1 step,Random trigger #5,12,initial,extratrees,2b
+Household,1 step,Random trigger #5,27,trigger,dependence,
+Household,1 step,Random trigger #5,27,tier1,extratrees,
+Household,1 step,Random trigger #5,39,tier2,forest,2b
+Household,1 step,Random trigger #5,150,trigger,dependence,
+Household,1 step,Random trigger #5,150,tier1,forest,
+Household,1 step,Random trigger #5,162,tier2,extratrees,2b
+Household,1 step,Random trigger #5,168,trigger,dependence,
+Household,1 step,Random trigger #5,168,tier1,extratrees,
+Household,1 step,Random trigger #5,180,tier2,extratrees,2b
+Household,1 step,DLinear (Phase I fit),12,dlinear_lr,0,
+Household,1 step,Online DLinear,12,dlinear_lr,0.0001,
+Household,1 day,ACF-MAAR,12,initial,huber,2a
+Household,1 day,ACF-MAAR,28,trigger,dependence,
+Household,1 day,ACF-MAAR,28,tier1,huber,
+Household,1 day,ACF-MAAR,40,tier2,huber,2a
+Household,1 day,ACF-MAAR,64,trigger,dependence,
+Household,1 day,ACF-MAAR,64,tier1,huber,
+Household,1 day,ACF-MAAR,76,tier2,huber,2a
+Household,1 day,ACF-MAAR,86,trigger,dependence,
+Household,1 day,ACF-MAAR,86,tier1,huber,
+Household,1 day,ACF-MAAR,98,tier2,huber,2a
+Household,1 day,Static (ACF lags),12,initial,huber,2a
+Household,1 day,Static (recent lags),12,initial,huber,2b
+Household,1 day,Periodic weekly,12,initial,huber,2a
+Household,1 day,Periodic weekly,12,tier2,huber,2a
+Household,1 day,Periodic weekly,13,tier2,bayes,2a
+Household,1 day,Periodic weekly,14,tier2,bayes,2a
+Household,1 day,Periodic weekly,15,tier2,huber,2a
+Household,1 day,Periodic weekly,16,tier2,huber,2a
+Household,1 day,Periodic weekly,17,tier2,huber,2a
+Household,1 day,Periodic weekly,18,tier2,huber,2a
+Household,1 day,Periodic weekly,19,tier2,bayes,2a
+Household,1 day,Periodic weekly,20,tier2,bayes,2a
+Household,1 day,Periodic weekly,21,tier2,bayes,2a
+Household,1 day,Periodic weekly,22,tier2,huber,2a
+Household,1 day,Periodic weekly,23,tier2,huber,2a
+Household,1 day,Periodic weekly,24,tier2,bayes,2a
+Household,1 day,Periodic weekly,25,tier2,bayes,2a
+Household,1 day,Periodic weekly,26,tier2,bayes,2a
+Household,1 day,Periodic weekly,27,tier2,bayes,2a
+Household,1 day,Periodic weekly,28,tier2,ols,2a
+Household,1 day,Periodic weekly,29,tier2,huber,2a
+Household,1 day,Periodic weekly,30,tier2,huber,2a
+Household,1 day,Periodic weekly,31,tier2,huber,2a
+Household,1 day,Periodic weekly,32,tier2,huber,2a
+Household,1 day,Periodic weekly,33,tier2,pa,2a
+Household,1 day,Periodic weekly,34,tier2,bayes,2a
+Household,1 day,Periodic weekly,35,tier2,bayes,2a
+Household,1 day,Periodic weekly,36,tier2,bayes,2a
+Household,1 day,Periodic weekly,37,tier2,bayes,2b
+Household,1 day,Periodic weekly,38,tier2,bayes,2a
+Household,1 day,Periodic weekly,39,tier2,huber,2a
+Household,1 day,Periodic weekly,40,tier2,huber,2a
+Household,1 day,Periodic weekly,41,tier2,bayes,2a
+Household,1 day,Periodic weekly,42,tier2,bayes,2a
+Household,1 day,Periodic weekly,43,tier2,huber,2a
+Household,1 day,Periodic weekly,44,tier2,huber,2a
+Household,1 day,Periodic weekly,45,tier2,huber,2a
+Household,1 day,Periodic weekly,46,tier2,pa,2a
+Household,1 day,Periodic weekly,47,tier2,huber,2a
+Household,1 day,Periodic weekly,48,tier2,huber,2a
+Household,1 day,Periodic weekly,49,tier2,huber,2a
+Household,1 day,Periodic weekly,50,tier2,huber,2a
+Household,1 day,Periodic weekly,51,tier2,huber,2a
+Household,1 day,Periodic weekly,52,tier2,huber,2a
+Household,1 day,Periodic weekly,53,tier2,huber,2a
+Household,1 day,Periodic weekly,54,tier2,bayes,2a
+Household,1 day,Periodic weekly,55,tier2,huber,2a
+Household,1 day,Periodic weekly,56,tier2,huber,2a
+Household,1 day,Periodic weekly,57,tier2,huber,2a
+Household,1 day,Periodic weekly,58,tier2,huber,2a
+Household,1 day,Periodic weekly,59,tier2,huber,2a
+Household,1 day,Periodic weekly,60,tier2,huber,2a
+Household,1 day,Periodic weekly,61,tier2,huber,2a
+Household,1 day,Periodic weekly,62,tier2,huber,2a
+Household,1 day,Periodic weekly,63,tier2,huber,2a
+Household,1 day,Periodic weekly,64,tier2,huber,2a
+Household,1 day,Periodic weekly,65,tier2,huber,2a
+Household,1 day,Periodic weekly,66,tier2,pa,2a
+Household,1 day,Periodic weekly,67,tier2,huber,2a
+Household,1 day,Periodic weekly,68,tier2,bayes,2a
+Household,1 day,Periodic weekly,69,tier2,huber,2a
+Household,1 day,Periodic weekly,70,tier2,bayes,2a
+Household,1 day,Periodic weekly,71,tier2,pa,2a
+Household,1 day,Periodic weekly,72,tier2,huber,2a
+Household,1 day,Periodic weekly,73,tier2,huber,2a
+Household,1 day,Periodic weekly,74,tier2,huber,2a
+Household,1 day,Periodic weekly,75,tier2,pa,2a
+Household,1 day,Periodic weekly,76,tier2,huber,2a
+Household,1 day,Periodic weekly,77,tier2,huber,2a
+Household,1 day,Periodic weekly,78,tier2,huber,2a
+Household,1 day,Periodic weekly,79,tier2,huber,2a
+Household,1 day,Periodic weekly,80,tier2,huber,2a
+Household,1 day,Periodic weekly,81,tier2,bayes,2a
+Household,1 day,Periodic weekly,82,tier2,huber,2a
+Household,1 day,Periodic weekly,83,tier2,huber,2a
+Household,1 day,Periodic weekly,84,tier2,huber,2a
+Household,1 day,Periodic weekly,85,tier2,huber,2a
+Household,1 day,Periodic weekly,86,tier2,huber,2a
+Household,1 day,Periodic weekly,87,tier2,huber,2a
+Household,1 day,Periodic weekly,88,tier2,huber,2a
+Household,1 day,Periodic weekly,89,tier2,bayes,2a
+Household,1 day,Periodic weekly,90,tier2,pa,2a
+Household,1 day,Periodic weekly,91,tier2,bayes,2a
+Household,1 day,Periodic weekly,92,tier2,bayes,2a
+Household,1 day,Periodic weekly,93,tier2,bayes,2a
+Household,1 day,Periodic weekly,94,tier2,bayes,2a
+Household,1 day,Periodic weekly,95,tier2,bayes,2a
+Household,1 day,Periodic weekly,96,tier2,huber,2a
+Household,1 day,Periodic weekly,97,tier2,bayes,2a
+Household,1 day,Periodic weekly,98,tier2,huber,2a
+Household,1 day,Periodic weekly,99,tier2,huber,2a
+Household,1 day,Periodic weekly,100,tier2,huber,2a
+Household,1 day,Periodic weekly,101,tier2,huber,2a
+Household,1 day,Periodic weekly,102,tier2,huber,2a
+Household,1 day,Periodic weekly,103,tier2,huber,2a
+Household,1 day,Periodic weekly,104,tier2,huber,2a
+Household,1 day,Periodic weekly,105,tier2,huber,2a
+Household,1 day,Periodic weekly,106,tier2,huber,2a
+Household,1 day,Periodic weekly,107,tier2,huber,2a
+Household,1 day,Periodic weekly,108,tier2,huber,2a
+Household,1 day,Periodic weekly,109,tier2,huber,2a
+Household,1 day,Periodic weekly,110,tier2,huber,2a
+Household,1 day,Periodic weekly,111,tier2,huber,2a
+Household,1 day,Periodic weekly,112,tier2,huber,2a
+Household,1 day,Periodic weekly,113,tier2,huber,2a
+Household,1 day,Periodic weekly,114,tier2,huber,2a
+Household,1 day,Periodic weekly,115,tier2,huber,2a
+Household,1 day,Periodic weekly,116,tier2,huber,2a
+Household,1 day,Periodic weekly,117,tier2,bayes,2a
+Household,1 day,Periodic weekly,118,tier2,huber,2a
+Household,1 day,Periodic weekly,119,tier2,huber,2a
+Household,1 day,Periodic weekly,120,tier2,huber,2a
+Household,1 day,Periodic weekly,121,tier2,bayes,2a
+Household,1 day,Periodic weekly,122,tier2,huber,2a
+Household,1 day,Periodic weekly,123,tier2,bayes,2a
+Household,1 day,Periodic weekly,124,tier2,huber,2a
+Household,1 day,Periodic weekly,125,tier2,huber,2a
+Household,1 day,Periodic weekly,126,tier2,huber,2a
+Household,1 day,Periodic weekly,127,tier2,huber,2a
+Household,1 day,Periodic weekly,128,tier2,huber,2a
+Household,1 day,Periodic weekly,129,tier2,huber,2a
+Household,1 day,Periodic weekly,130,tier2,huber,2a
+Household,1 day,Periodic weekly,131,tier2,huber,2a
+Household,1 day,Periodic weekly,132,tier2,huber,2a
+Household,1 day,Periodic weekly,133,tier2,bayes,2a
+Household,1 day,Periodic weekly,134,tier2,huber,2a
+Household,1 day,Periodic weekly,135,tier2,huber,2a
+Household,1 day,Periodic weekly,136,tier2,huber,2a
+Household,1 day,Periodic weekly,137,tier2,huber,2a
+Household,1 day,Periodic weekly,138,tier2,huber,2a
+Household,1 day,Periodic weekly,139,tier2,huber,2a
+Household,1 day,Periodic weekly,140,tier2,huber,2a
+Household,1 day,Periodic weekly,141,tier2,huber,2a
+Household,1 day,Periodic weekly,142,tier2,huber,2a
+Household,1 day,Periodic weekly,143,tier2,huber,2a
+Household,1 day,Periodic weekly,144,tier2,huber,2a
+Household,1 day,Periodic weekly,145,tier2,bayes,2a
+Household,1 day,Periodic weekly,146,tier2,huber,2a
+Household,1 day,Periodic weekly,147,tier2,huber,2a
+Household,1 day,Periodic weekly,148,tier2,huber,2a
+Household,1 day,Periodic weekly,149,tier2,huber,2a
+Household,1 day,Periodic weekly,150,tier2,huber,2a
+Household,1 day,Periodic weekly,151,tier2,huber,2a
+Household,1 day,Periodic weekly,152,tier2,huber,2a
+Household,1 day,Periodic weekly,153,tier2,huber,2a
+Household,1 day,Periodic weekly,154,tier2,huber,2a
+Household,1 day,Periodic weekly,155,tier2,huber,2a
+Household,1 day,Periodic weekly,156,tier2,huber,2a
+Household,1 day,Periodic weekly,157,tier2,huber,2a
+Household,1 day,Periodic weekly,158,tier2,huber,2a
+Household,1 day,Periodic weekly,159,tier2,huber,2a
+Household,1 day,Periodic weekly,160,tier2,huber,2a
+Household,1 day,Periodic weekly,161,tier2,huber,2a
+Household,1 day,Periodic weekly,162,tier2,huber,2a
+Household,1 day,Periodic weekly,163,tier2,huber,2a
+Household,1 day,Periodic weekly,164,tier2,huber,2a
+Household,1 day,Periodic weekly,165,tier2,pa,2a
+Household,1 day,Periodic weekly,166,tier2,huber,2a
+Household,1 day,Periodic weekly,167,tier2,huber,2a
+Household,1 day,Periodic weekly,168,tier2,huber,2a
+Household,1 day,Periodic weekly,169,tier2,huber,2a
+Household,1 day,Periodic weekly,170,tier2,huber,2a
+Household,1 day,Periodic weekly,171,tier2,huber,2a
+Household,1 day,Periodic weekly,172,tier2,huber,2a
+Household,1 day,Periodic weekly,173,tier2,huber,2a
+Household,1 day,Periodic weekly,174,tier2,huber,2a
+Household,1 day,Periodic weekly,175,tier2,huber,2a
+Household,1 day,Periodic weekly,176,tier2,huber,2a
+Household,1 day,Periodic weekly,177,tier2,huber,2a
+Household,1 day,Periodic weekly,178,tier2,huber,2a
+Household,1 day,Periodic weekly,179,tier2,huber,2a
+Household,1 day,Periodic weekly,180,tier2,huber,2a
+Household,1 day,Periodic weekly,181,tier2,huber,2a
+Household,1 day,Periodic weekly,182,tier2,huber,2a
+Household,1 day,Periodic weekly,183,tier2,huber,2a
+Household,1 day,Periodic weekly,184,tier2,huber,2a
+Household,1 day,Periodic weekly,185,tier2,huber,2a
+Household,1 day,Periodic weekly,186,tier2,huber,2a
+Household,1 day,Periodic weekly,187,tier2,huber,2a
+Household,1 day,Periodic weekly,188,tier2,huber,2a
+Household,1 day,Periodic weekly,189,tier2,huber,2a
+Household,1 day,Periodic weekly,190,tier2,huber,2a
+Household,1 day,Periodic weekly,191,tier2,huber,2a
+Household,1 day,Periodic weekly,192,tier2,huber,2a
+Household,1 day,Periodic weekly,193,tier2,huber,2b
+Household,1 day,Periodic weekly,194,tier2,huber,2a
+Household,1 day,Periodic weekly,195,tier2,bayes,2a
+Household,1 day,Periodic weekly,196,tier2,huber,2b
+Household,1 day,Periodic weekly,197,tier2,huber,2a
+Household,1 day,Periodic weekly,198,tier2,bayes,2b
+Household,1 day,Periodic weekly,199,tier2,huber,2a
+Household,1 day,Periodic weekly,200,tier2,huber,2a
+Household,1 day,Periodic weekly,201,tier2,huber,2a
+Household,1 day,Periodic weekly,202,tier2,huber,2a
+Household,1 day,Periodic weekly,203,tier2,huber,2a
+Household,1 day,Periodic weekly,204,tier2,huber,2a
+Household,1 day,"ACF-MAAR, ACF trigger only",12,initial,huber,2a
+Household,1 day,"ACF-MAAR, ACF trigger only",28,trigger,dependence,
+Household,1 day,"ACF-MAAR, ACF trigger only",28,tier1,huber,
+Household,1 day,"ACF-MAAR, ACF trigger only",40,tier2,huber,2a
+Household,1 day,"ACF-MAAR, ACF trigger only",64,trigger,dependence,
+Household,1 day,"ACF-MAAR, ACF trigger only",64,tier1,huber,
+Household,1 day,"ACF-MAAR, ACF trigger only",76,tier2,huber,2a
+Household,1 day,"ACF-MAAR, ACF trigger only",86,trigger,dependence,
+Household,1 day,"ACF-MAAR, ACF trigger only",86,tier1,huber,
+Household,1 day,"ACF-MAAR, ACF trigger only",98,tier2,huber,2a
+Household,1 day,"ACF-MAAR, ADWIN trigger only",12,initial,huber,2a
+Household,1 day,"ACF-MAAR, ADWIN trigger only",90,trigger,ADWIN,
+Household,1 day,"ACF-MAAR, ADWIN trigger only",90,tier1,huber,
+Household,1 day,"ACF-MAAR, ADWIN trigger only",141,trigger,ADWIN,
+Household,1 day,"ACF-MAAR, ADWIN trigger only",141,tier1,huber,
+Household,1 day,"ACF-MAAR, no gate",12,initial,huber,2a
+Household,1 day,"ACF-MAAR, no gate",28,trigger,dependence,
+Household,1 day,"ACF-MAAR, no gate",28,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, no gate",64,trigger,dependence,
+Household,1 day,"ACF-MAAR, no gate",64,tier2,huber,2a
+Household,1 day,"ACF-MAAR, no gate",86,trigger,dependence,
+Household,1 day,"ACF-MAAR, no gate",86,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, recent lags",12,initial,huber,2b
+Household,1 day,"ACF-MAAR, recent lags",28,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags",28,tier1,huber,
+Household,1 day,"ACF-MAAR, recent lags",40,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, recent lags",64,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags",64,tier1,extratrees,
+Household,1 day,"ACF-MAAR, recent lags",76,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, recent lags",86,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags",86,tier1,extratrees,
+Household,1 day,"ACF-MAAR, recent lags",98,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, recent lags, no gate",12,initial,huber,2b
+Household,1 day,"ACF-MAAR, recent lags, no gate",28,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags, no gate",28,tier2,extratrees,2b
+Household,1 day,"ACF-MAAR, recent lags, no gate",64,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags, no gate",64,tier2,huber,2a
+Household,1 day,"ACF-MAAR, recent lags, no gate",86,trigger,dependence,
+Household,1 day,"ACF-MAAR, recent lags, no gate",86,tier2,huber,2b
+Household,1 day,CUSUM-triggered,12,initial,huber,2a
+Household,1 day,CUSUM-triggered,54,trigger,dependence,
+Household,1 day,CUSUM-triggered,54,tier1,huber,
+Household,1 day,CUSUM-triggered,66,tier2,pa,2a
+Household,1 day,CUSUM-triggered,96,trigger,dependence,
+Household,1 day,CUSUM-triggered,96,tier1,pa,
+Household,1 day,CUSUM-triggered,101,trigger,dependence,
+Household,1 day,CUSUM-triggered,101,tier1,pa,
+Household,1 day,CUSUM-triggered,113,tier2,huber,2a
+Household,1 day,CUSUM-triggered,114,trigger,dependence,
+Household,1 day,CUSUM-triggered,114,tier1,huber,
+Household,1 day,CUSUM-triggered,126,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,12,initial,huber,2a
+Household,1 day,EWMA-ac1-triggered,35,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,35,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,36,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,36,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,48,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,50,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,50,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,58,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,58,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,70,tier2,bayes,2a
+Household,1 day,EWMA-ac1-triggered,76,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,76,tier1,bayes,
+Household,1 day,EWMA-ac1-triggered,81,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,81,tier1,bayes,
+Household,1 day,EWMA-ac1-triggered,93,tier2,bayes,2a
+Household,1 day,EWMA-ac1-triggered,95,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,95,tier1,bayes,
+Household,1 day,EWMA-ac1-triggered,99,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,99,tier1,bayes,
+Household,1 day,EWMA-ac1-triggered,111,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,120,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,120,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,132,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,153,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,153,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,154,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,154,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,166,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,173,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,173,tier1,huber,
+Household,1 day,EWMA-ac1-triggered,185,tier2,huber,2a
+Household,1 day,EWMA-ac1-triggered,193,trigger,dependence,
+Household,1 day,EWMA-ac1-triggered,193,tier1,huber,
+Household,1 day,Random trigger #1,12,initial,huber,2a
+Household,1 day,Random trigger #1,19,trigger,dependence,
+Household,1 day,Random trigger #1,19,tier1,huber,
+Household,1 day,Random trigger #1,31,tier2,huber,2a
+Household,1 day,Random trigger #1,33,trigger,dependence,
+Household,1 day,Random trigger #1,33,tier1,huber,
+Household,1 day,Random trigger #1,45,tier2,huber,2a
+Household,1 day,Random trigger #1,73,trigger,dependence,
+Household,1 day,Random trigger #1,73,tier1,huber,
+Household,1 day,Random trigger #1,85,tier2,huber,2a
+Household,1 day,Random trigger #2,12,initial,huber,2a
+Household,1 day,Random trigger #2,83,trigger,dependence,
+Household,1 day,Random trigger #2,83,tier1,huber,
+Household,1 day,Random trigger #2,95,tier2,bayes,2a
+Household,1 day,Random trigger #2,96,trigger,dependence,
+Household,1 day,Random trigger #2,96,tier1,bayes,
+Household,1 day,Random trigger #2,108,tier2,huber,2a
+Household,1 day,Random trigger #2,120,trigger,dependence,
+Household,1 day,Random trigger #2,120,tier1,huber,
+Household,1 day,Random trigger #2,132,tier2,huber,2a
+Household,1 day,Random trigger #3,12,initial,huber,2a
+Household,1 day,Random trigger #3,90,trigger,ADWIN,
+Household,1 day,Random trigger #3,90,tier1,huber,
+Household,1 day,Random trigger #3,141,trigger,ADWIN,
+Household,1 day,Random trigger #3,141,tier1,huber,
+Household,1 day,Random trigger #3,152,trigger,dependence,
+Household,1 day,Random trigger #3,152,tier1,huber,
+Household,1 day,Random trigger #3,154,trigger,dependence,
+Household,1 day,Random trigger #3,154,tier1,huber,
+Household,1 day,Random trigger #3,161,trigger,dependence,
+Household,1 day,Random trigger #3,161,tier1,huber,
+Household,1 day,Random trigger #3,173,tier2,huber,2a
+Household,1 day,Random trigger #4,12,initial,huber,2a
+Household,1 day,Random trigger #4,50,trigger,dependence,
+Household,1 day,Random trigger #4,50,tier1,huber,
+Household,1 day,Random trigger #4,62,tier2,huber,2a
+Household,1 day,Random trigger #4,88,trigger,dependence,
+Household,1 day,Random trigger #4,88,tier1,huber,
+Household,1 day,Random trigger #4,100,tier2,huber,2a
+Household,1 day,Random trigger #4,139,trigger,ADWIN,
+Household,1 day,Random trigger #4,139,tier1,huber,
+Household,1 day,Random trigger #4,196,trigger,dependence,
+Household,1 day,Random trigger #4,196,tier1,huber,
+Household,1 day,Random trigger #5,12,initial,huber,2a
+Household,1 day,Random trigger #5,27,trigger,dependence,
+Household,1 day,Random trigger #5,27,tier1,huber,
+Household,1 day,Random trigger #5,39,tier2,huber,2a
+Household,1 day,Random trigger #5,91,trigger,ADWIN,
+Household,1 day,Random trigger #5,91,tier1,huber,
+Household,1 day,Random trigger #5,142,trigger,ADWIN,
+Household,1 day,Random trigger #5,142,tier1,huber,
+Household,1 day,Random trigger #5,150,trigger,dependence,
+Household,1 day,Random trigger #5,150,tier1,huber,
+Household,1 day,Random trigger #5,162,tier2,huber,2a
+Household,1 day,Random trigger #5,168,trigger,dependence,
+Household,1 day,Random trigger #5,168,tier1,huber,
+Household,1 day,Random trigger #5,180,tier2,huber,2a
+Household,1 day,DLinear (Phase I fit),12,dlinear_lr,0,
+Household,1 day,Online DLinear,12,dlinear_lr,1e-05,
+ETTm1,1 step,ACF-MAAR,12,initial,extratrees,2b
+ETTm1,1 step,ACF-MAAR,93,trigger,dependence,
+ETTm1,1 step,ACF-MAAR,93,tier1,extratrees,
+ETTm1,1 step,Static (ACF lags),12,initial,extratrees,2b
+ETTm1,1 step,Static (recent lags),12,initial,extratrees,2b
+ETTm1,1 step,Periodic weekly,12,initial,extratrees,2b
+ETTm1,1 step,Periodic weekly,12,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,13,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,14,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,15,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,16,tier2,enet,2b
+ETTm1,1 step,Periodic weekly,17,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,18,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,19,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,20,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,21,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,22,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,23,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,24,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,25,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,26,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,27,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,28,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,29,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,30,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,31,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,32,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,33,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,34,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,35,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,36,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,37,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,38,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,39,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,40,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,41,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,42,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,43,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,44,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,45,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,46,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,47,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,48,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,49,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,50,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,51,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,52,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,53,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,54,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,55,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,56,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,57,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,58,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,59,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,60,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,61,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,62,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,63,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,64,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,65,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,66,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,67,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,68,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,69,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,70,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,71,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,72,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,73,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,74,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,75,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,76,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,77,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,78,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,79,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,80,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,81,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,82,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,83,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,84,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,85,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,86,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,87,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,88,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,89,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,90,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,91,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,92,tier2,lasso,2b
+ETTm1,1 step,Periodic weekly,93,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,94,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,95,tier2,omp,2b
+ETTm1,1 step,Periodic weekly,96,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,97,tier2,bayes,2b
+ETTm1,1 step,Periodic weekly,98,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,99,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,100,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,101,tier2,extratrees,2b
+ETTm1,1 step,Periodic weekly,102,tier2,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, ACF trigger only",12,initial,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, ACF trigger only",93,trigger,dependence,
+ETTm1,1 step,"ACF-MAAR, ACF trigger only",93,tier1,extratrees,
+ETTm1,1 step,"ACF-MAAR, ADWIN trigger only",12,initial,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, no gate",12,initial,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, no gate",93,trigger,dependence,
+ETTm1,1 step,"ACF-MAAR, no gate",93,tier2,ridge,2b
+ETTm1,1 step,"ACF-MAAR, recent lags",12,initial,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, recent lags",93,trigger,dependence,
+ETTm1,1 step,"ACF-MAAR, recent lags",93,tier1,extratrees,
+ETTm1,1 step,"ACF-MAAR, recent lags, no gate",12,initial,extratrees,2b
+ETTm1,1 step,"ACF-MAAR, recent lags, no gate",93,trigger,dependence,
+ETTm1,1 step,"ACF-MAAR, recent lags, no gate",93,tier2,extratrees,2b
+ETTm1,1 step,CUSUM-triggered,12,initial,extratrees,2b
+ETTm1,1 step,CUSUM-triggered,23,trigger,dependence,
+ETTm1,1 step,CUSUM-triggered,23,tier1,extratrees,
+ETTm1,1 step,CUSUM-triggered,35,tier2,extratrees,2b
+ETTm1,1 step,EWMA-ac1-triggered,12,initial,extratrees,2b
+ETTm1,1 step,EWMA-ac1-triggered,23,trigger,dependence,
+ETTm1,1 step,EWMA-ac1-triggered,23,tier1,extratrees,
+ETTm1,1 step,EWMA-ac1-triggered,35,tier2,extratrees,2b
+ETTm1,1 step,EWMA-ac1-triggered,48,trigger,dependence,
+ETTm1,1 step,EWMA-ac1-triggered,48,tier1,extratrees,
+ETTm1,1 step,EWMA-ac1-triggered,60,tier2,omp,2b
+ETTm1,1 step,Random trigger #1,12,initial,extratrees,2b
+ETTm1,1 step,Random trigger #1,18,trigger,dependence,
+ETTm1,1 step,Random trigger #1,18,tier1,extratrees,
+ETTm1,1 step,Random trigger #1,30,tier2,lasso,2b
+ETTm1,1 step,Random trigger #2,12,initial,extratrees,2b
+ETTm1,1 step,Random trigger #2,34,trigger,dependence,
+ETTm1,1 step,Random trigger #2,34,tier1,extratrees,
+ETTm1,1 step,Random trigger #2,46,tier2,omp,2b
+ETTm1,1 step,Random trigger #3,12,initial,extratrees,2b
+ETTm1,1 step,Random trigger #3,79,trigger,dependence,
+ETTm1,1 step,Random trigger #3,79,tier1,extratrees,
+ETTm1,1 step,Random trigger #3,91,tier2,lasso,2b
+ETTm1,1 step,Random trigger #4,12,initial,extratrees,2b
+ETTm1,1 step,Random trigger #4,18,trigger,dependence,
+ETTm1,1 step,Random trigger #4,18,tier1,extratrees,
+ETTm1,1 step,Random trigger #4,30,tier2,lasso,2b
+ETTm1,1 step,Random trigger #5,12,initial,extratrees,2b
+ETTm1,1 step,Random trigger #5,57,trigger,dependence,
+ETTm1,1 step,Random trigger #5,57,tier1,extratrees,
+ETTm1,1 step,Random trigger #5,69,tier2,extratrees,2b
+ETTm1,1 step,DLinear (Phase I fit),12,dlinear_lr,0,
+ETTm1,1 step,Online DLinear,12,dlinear_lr,1e-05,
+ETTm1,1 day,ACF-MAAR,12,initial,extratrees,2b
+ETTm1,1 day,ACF-MAAR,76,trigger,ADWIN,
+ETTm1,1 day,ACF-MAAR,76,tier1,extratrees,
+ETTm1,1 day,ACF-MAAR,93,trigger,dependence,
+ETTm1,1 day,ACF-MAAR,93,tier1,extratrees,
+ETTm1,1 day,Static (ACF lags),12,initial,extratrees,2b
+ETTm1,1 day,Static (recent lags),12,initial,extratrees,2b
+ETTm1,1 day,Periodic weekly,12,initial,extratrees,2b
+ETTm1,1 day,Periodic weekly,12,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,13,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,14,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,15,tier2,pa,2b
+ETTm1,1 day,Periodic weekly,16,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,17,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,18,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,19,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,20,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,21,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,22,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,23,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,24,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,25,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,26,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,27,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,28,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,29,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,30,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,31,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,32,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,33,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,34,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,35,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,36,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,37,tier2,bayes,2b
+ETTm1,1 day,Periodic weekly,38,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,39,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,40,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,41,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,42,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,43,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,44,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,45,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,46,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,47,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,48,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,49,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,50,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,51,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,52,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,53,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,54,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,55,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,56,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,57,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,58,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,59,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,60,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,61,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,62,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,63,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,64,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,65,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,66,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,67,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,68,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,69,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,70,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,71,tier2,ols,2b
+ETTm1,1 day,Periodic weekly,72,tier2,omp,2b
+ETTm1,1 day,Periodic weekly,73,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,74,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,75,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,76,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,77,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,78,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,79,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,80,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,81,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,82,tier2,ols,2b
+ETTm1,1 day,Periodic weekly,83,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,84,tier2,omp,2b
+ETTm1,1 day,Periodic weekly,85,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,86,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,87,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,88,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,89,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,90,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,91,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,92,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,93,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,94,tier2,forest,2b
+ETTm1,1 day,Periodic weekly,95,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,96,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,97,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,98,tier2,bayes,2b
+ETTm1,1 day,Periodic weekly,99,tier2,extratrees,2b
+ETTm1,1 day,Periodic weekly,100,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,101,tier2,huber,2b
+ETTm1,1 day,Periodic weekly,102,tier2,huber,2b
+ETTm1,1 day,"ACF-MAAR, ACF trigger only",12,initial,extratrees,2b
+ETTm1,1 day,"ACF-MAAR, ACF trigger only",93,trigger,dependence,
+ETTm1,1 day,"ACF-MAAR, ACF trigger only",93,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, ADWIN trigger only",12,initial,extratrees,2b
+ETTm1,1 day,"ACF-MAAR, ADWIN trigger only",76,trigger,ADWIN,
+ETTm1,1 day,"ACF-MAAR, ADWIN trigger only",76,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, no gate",12,initial,extratrees,2b
+ETTm1,1 day,"ACF-MAAR, no gate",76,trigger,ADWIN,
+ETTm1,1 day,"ACF-MAAR, no gate",76,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, no gate",93,trigger,dependence,
+ETTm1,1 day,"ACF-MAAR, no gate",93,tier2,pa,2b
+ETTm1,1 day,"ACF-MAAR, recent lags",12,initial,extratrees,2b
+ETTm1,1 day,"ACF-MAAR, recent lags",76,trigger,ADWIN,
+ETTm1,1 day,"ACF-MAAR, recent lags",76,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, recent lags",93,trigger,dependence,
+ETTm1,1 day,"ACF-MAAR, recent lags",93,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, recent lags, no gate",12,initial,extratrees,2b
+ETTm1,1 day,"ACF-MAAR, recent lags, no gate",76,trigger,ADWIN,
+ETTm1,1 day,"ACF-MAAR, recent lags, no gate",76,tier1,extratrees,
+ETTm1,1 day,"ACF-MAAR, recent lags, no gate",93,trigger,dependence,
+ETTm1,1 day,"ACF-MAAR, recent lags, no gate",93,tier2,pa,2b
+ETTm1,1 day,CUSUM-triggered,12,initial,extratrees,2b
+ETTm1,1 day,CUSUM-triggered,23,trigger,dependence,
+ETTm1,1 day,CUSUM-triggered,23,tier1,extratrees,
+ETTm1,1 day,CUSUM-triggered,35,tier2,extratrees,2b
+ETTm1,1 day,CUSUM-triggered,97,trigger,ADWIN,
+ETTm1,1 day,CUSUM-triggered,97,tier1,extratrees,
+ETTm1,1 day,EWMA-ac1-triggered,12,initial,extratrees,2b
+ETTm1,1 day,EWMA-ac1-triggered,23,trigger,dependence,
+ETTm1,1 day,EWMA-ac1-triggered,23,tier1,extratrees,
+ETTm1,1 day,EWMA-ac1-triggered,35,tier2,extratrees,2b
+ETTm1,1 day,EWMA-ac1-triggered,48,trigger,dependence,
+ETTm1,1 day,EWMA-ac1-triggered,48,tier1,extratrees,
+ETTm1,1 day,EWMA-ac1-triggered,60,tier2,extratrees,2b
+ETTm1,1 day,Random trigger #1,12,initial,extratrees,2b
+ETTm1,1 day,Random trigger #1,18,trigger,dependence,
+ETTm1,1 day,Random trigger #1,18,tier1,extratrees,
+ETTm1,1 day,Random trigger #1,30,tier2,extratrees,2b
+ETTm1,1 day,Random trigger #1,82,trigger,ADWIN,
+ETTm1,1 day,Random trigger #1,82,tier1,extratrees,
+ETTm1,1 day,Random trigger #2,12,initial,extratrees,2b
+ETTm1,1 day,Random trigger #2,34,trigger,dependence,
+ETTm1,1 day,Random trigger #2,34,tier1,extratrees,
+ETTm1,1 day,Random trigger #2,46,tier2,huber,2b
+ETTm1,1 day,Random trigger #3,12,initial,extratrees,2b
+ETTm1,1 day,Random trigger #3,76,trigger,ADWIN,
+ETTm1,1 day,Random trigger #3,76,tier1,extratrees,
+ETTm1,1 day,Random trigger #3,79,trigger,dependence,
+ETTm1,1 day,Random trigger #3,79,tier1,extratrees,
+ETTm1,1 day,Random trigger #3,91,tier2,extratrees,2b
+ETTm1,1 day,Random trigger #4,12,initial,extratrees,2b
+ETTm1,1 day,Random trigger #4,18,trigger,dependence,
+ETTm1,1 day,Random trigger #4,18,tier1,extratrees,
+ETTm1,1 day,Random trigger #4,30,tier2,extratrees,2b
+ETTm1,1 day,Random trigger #4,82,trigger,ADWIN,
+ETTm1,1 day,Random trigger #4,82,tier1,extratrees,
+ETTm1,1 day,Random trigger #5,12,initial,extratrees,2b
+ETTm1,1 day,Random trigger #5,57,trigger,dependence,
+ETTm1,1 day,Random trigger #5,57,tier1,extratrees,
+ETTm1,1 day,Random trigger #5,69,tier2,extratrees,2b
+ETTm1,1 day,DLinear (Phase I fit),12,dlinear_lr,0,
+ETTm1,1 day,Online DLinear,12,dlinear_lr,1e-06,
