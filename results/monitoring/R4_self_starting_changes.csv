@@ -1,0 +1,11 @@
+dataset,change_week,confirmed_week,event,month,weeks_since_phase1,reference_week
+AEMO_NSW,2023-05-08,2023-05-15,,5,6,pooled
+AEMO_NSW,2023-09-04,2023-09-11,,9,3,pooled
+AEMO_NSW,2024-02-19,2024-02-26,,2,10,pooled
+AEMO_NSW,2024-11-25,2024-12-02,,11,26,pooled
+AEMO_NSW,2025-06-09,2025-06-16,,6,14,pooled
+AEMO_NSW,2025-12-15,2025-12-22,,12,13,pooled
+ETTm1,2018-04-02,2018-04-09,,4,79,pooled
+Household,2007-06-18,2007-06-25,,6,14,pooled
+Household,2008-02-25,2008-03-03,,2,22,pooled
+Household,2008-07-28,2008-08-04,August holidays,7,8,pooled
